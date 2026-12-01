@@ -11,6 +11,33 @@ document.addEventListener('click', event => {
   if (menu.open && !menu.contains(event.target)) menu.open = false;
 });
 
+if (typeof HTMLElement.prototype.showPopover === 'function') {
+  const sectionNav = document.querySelector('.sections-nav');
+  for (const toggle of sectionNav.querySelectorAll('.section-toggle')) {
+    const panel = document.getElementById(toggle.getAttribute('popovertarget'));
+    panel.addEventListener('beforetoggle', event => {
+      if (event.newState !== 'open') return;
+      const bounds = toggle.closest('.section-tab').getBoundingClientRect();
+      const viewport = document.documentElement;
+      const panelWidth = Math.min(304, viewport.clientWidth - 24);
+      const left = Math.min(Math.max(12, bounds.left), viewport.clientWidth - panelWidth - 12);
+      const below = viewport.clientHeight - bounds.bottom - 16;
+      const above = bounds.top - 16;
+      const alignAbove = below < 170 && above > below;
+
+      panel.style.setProperty('--flyout-left', left + 'px');
+      panel.style.setProperty('--flyout-top', alignAbove ? 'auto' : bounds.bottom + 6 + 'px');
+      panel.style.setProperty('--flyout-bottom', alignAbove ? viewport.clientHeight - bounds.top + 6 + 'px' : 'auto');
+      panel.style.setProperty('--flyout-height', Math.max(60, alignAbove ? above : below) + 'px');
+    });
+    toggle.hidden = false;
+  }
+  const closeFlyout = () => sectionNav.querySelector('.section-flyout:popover-open')?.hidePopover();
+  sectionNav.addEventListener('scroll', closeFlyout, { passive: true });
+  window.addEventListener('scroll', closeFlyout, { passive: true });
+  window.addEventListener('resize', closeFlyout);
+}
+
 for (const carousel of document.querySelectorAll('[data-carousel]')) {
   const slides = Array.from(carousel.querySelectorAll('[data-slide]'));
   const controls = carousel.querySelector('.carousel-controls');
@@ -54,7 +81,7 @@ if (searchResults) {
   const words = normalize(term).split(/\s+/).filter(Boolean);
   const collection = document.getElementById('search-items').content;
   const matches = Array.from(collection.children).filter(item => {
-    const searchable = normalize(item.textContent);
+    const searchable = normalize(item.textContent + ' ' + (item.dataset.searchTags || ''));
     return words.length && words.every(word => searchable.includes(word));
   });
   searchResults.append(...matches.map(item => item.cloneNode(true)));
@@ -69,14 +96,15 @@ const comments = document.querySelector('[data-comments]');
 if (comments) {
   const storedKey = 'tgda-local-comments-hexed';
   const list = document.querySelector('[data-comment-list]');
+  const template = document.getElementById('comment-item').content;
   const status = comments.querySelector('[role=status]');
   const input = comments.elements.comment;
   let saved = [];
 
   function render() {
     list.replaceChildren(...saved.map(text => {
-      const item = document.createElement('li');
-      item.textContent = text;
+      const item = template.firstElementChild.cloneNode(true);
+      item.querySelector('p').textContent = text;
       return item;
     }));
   }

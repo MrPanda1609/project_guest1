@@ -2,7 +2,7 @@
   {"id":"spider-verse","category":"dien-anh","title":"SPIDER-MAN: Beyond The Spider-Verse","deck":"Đã sẵn sàng cho cái kết hoành tráng nhất?","image":"spider","rail":"hero"},
   {"id":"arcane","category":"truyen-hinh","title":"Arcane tham vọng đưa hoạt hình với chất lượng điện ảnh lên màn ảnh nhỏ","image":"arcane","rail":"highlight"},
   {"id":"hon-dao-quen-lang","category":"dien-anh","title":"Hòn Đảo Quên Lãng","deck":"Siêu phẩm hoạt hình DreamWorks","image":"forgotten","rail":"highlight"},
-  {"id":"hexed","category":"dien-anh","title":"Đánh giá phim ‘Hexed’","deck":"Tác phẩm yếu nhất của Disney trong một năm tuyệt vời của phim hoạt hình","short":"Hexed gây tranh cãi trước thềm ra mắt","image":"hexed","thumbnail":"hexed-magic","author":"Trần Vũ Ngân","rail":"highlight"},
+  {"id":"hexed","category":"dien-anh","title":"Đánh giá phim ‘Hexed’","deck":"Tác phẩm yếu nhất của Disney trong một năm tuyệt vời của phim hoạt hình","short":"Hexed gây tranh cãi trước thềm ra mắt","image":"hexed","thumbnail":"hexed-magic","author":"Trần Vũ Ngân","rail":"highlight","tags":["Hoạt hình","Điện ảnh","Hexed","Disney","Walt Disney Animation"]},
   {"id":"dead-end-job","category":"truyen-hinh","title":"‘Dead-End Job’ vượt ‘Hoàng hậu tái hôn’ tại thị trường Hàn Quốc","image":"dead-end","rail":"tv"},
   {"id":"phim-han","category":"truyen-hinh","title":"Phim Hàn gây sốt toàn cầu: Nam chính diễn xuất xuất thần, từng giây đều khiến khán giả nghẹt thở","image":"kdrama","rail":"tv"},
   {"id":"hom-nay-troi-do-mua-bong-may","category":"truyen-hinh","title":"Dương Siêu Việt, Đổng Tư Thành nhận lời khen trong ‘Hôm nay trời đổ mưa bóng mây’","image":"rain","rail":"tv"},

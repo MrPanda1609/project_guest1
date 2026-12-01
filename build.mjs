@@ -35,17 +35,28 @@ const esc = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', 
 const articleLink = (post, root = '') => root + 'bai-viet/' + post.id + '.html';
 const categoryLink = (id, root = '') => root + 'chuyen-muc/' + id + '.html';
 const archive = rail => posts.filter(post => post.rail === rail);
+const postsFor = id => posts.filter(post => id === 'moi-nhat' || post.category === id || post.topics?.includes(id));
 const postById = id => posts.find(post => post.id === id);
 const headingFor = post => post.deck ? post.title + ' – ' + post.deck : post.title;
 const asset = (name, root = '') => root + 'assets/' + name + '.webp';
 const assets = new Set(await readdir('public/assets'));
+const intrinsicSizes = {
+  'hexed-poster': [550, 783],
+  'hexed-dark': [1400, 788],
+  'hexed-witches': [1600, 900],
+  'hexed-magic': [1200, 675],
+  'hexed-credits': [750, 1112],
+  'forgotten-poster': [750, 1125],
+  promo: [736, 736],
+};
 const ids = new Set();
 
 for (const post of posts) {
-  const { id, title, image, thumbnail, category, topics = [], body = [] } = post;
+  const { id, title, image, thumbnail, category, topics = [], body = [], tags = [] } = post;
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || ids.has(id) || !title?.trim() ||
       !Object.hasOwn(sections, category) || topics.some(topic => !Object.hasOwn(categories, topic)) ||
-      !assets.has(image + '.webp') || (thumbnail && !assets.has(thumbnail + '.webp'))) {
+      !assets.has(image + '.webp') || (thumbnail && !assets.has(thumbnail + '.webp')) ||
+      !Array.isArray(tags) || tags.some(tag => typeof tag !== 'string' || !tag.trim() || tag.length > 100)) {
     throw new Error('Kiểm tra ID, tiêu đề, chuyên mục và ảnh của bài ' + id);
   }
   if (!Array.isArray(body) || body.some(block => {
@@ -63,16 +74,32 @@ function photo(name, root, { eager = false, alt = '', sizes } = {}) {
   const responsive = sizes && assets.has(name + '-800.webp')
     ? ' srcset="' + asset(name + '-800', root) + ' 800w, ' + asset(name, root) + (name === 'hexed' ? ' 1800w' : name === 'forgotten' ? ' 900w' : ' 1200w') + '" sizes="' + sizes + '"'
     : '';
-  return '<img src="' + asset(name, root) + '"' + responsive + ' alt="' + esc(alt) + '" decoding="async"' +
+  const [width, height] = intrinsicSizes[name] || [];
+  const dimensions = width ? ' width="' + width + '" height="' + height + '"' : '';
+  return '<img src="' + asset(name, root) + '"' + responsive + dimensions + ' alt="' + esc(alt) + '" decoding="async"' +
     (eager ? ' fetchpriority="high"' : ' loading="lazy"') + '>';
 }
 
 function masthead(root, active) {
   const home = root + 'index.html';
-  const sectionLinks = Object.entries(sections).map(([id, label]) => {
+  const sectionItems = Object.entries(sections).map(([id, label]) => {
     const current = active === id ? ' aria-current="page"' : '';
-    return '<a href="' + categoryLink(id, root) + '"' + current + '>' + esc(label) + '</a>';
-  }).join('');
+    const href = categoryLink(id, root);
+    const link = '<a href="' + href + '"' + current + '>' + esc(label) + '</a>';
+    const submenu = 'section-' + id;
+    const entries = postsFor(id).slice(0,3).map(post =>
+      '<a href="' + articleLink(post, root) + '">' + esc(post.short || post.title) + '</a>').join('');
+    return {
+      link,
+      tab: `<div class="section-tab">${link}
+        <button type="button" class="section-toggle" popovertarget="${submenu}" aria-label="Mở mục ${esc(label)}" hidden>${icon('down')}</button>
+        <div id="${submenu}" class="section-flyout" popover="auto">
+          <a class="section-all" href="${href}">Xem tất cả <span class="visually-hidden">${esc(label)}</span></a>
+          ${entries}
+        </div>
+      </div>`,
+    };
+  });
   const eventLinks = Object.entries(events).map(([id, label]) =>
     '<a href="' + categoryLink(id, root) + '"' + (active === id ? ' aria-current="page"' : '') + '>' + esc(label) + '</a>').join('');
   return `<a class="skip" href="#noi-dung">Đến nội dung</a>
@@ -83,7 +110,7 @@ function masthead(root, active) {
       <div class="tools">
         <details class="menu">
           <summary aria-label="Mở chuyên mục">${icon('menu')}</summary>
-          <div class="menu-panel"><a href="${home}">Trang chủ</a>${sectionLinks}</div>
+          <div class="menu-panel"><a href="${home}">Trang chủ</a>${sectionItems.map(item => item.link).join('')}</div>
         </details>
         <form class="search" action="${root}tim-kiem.html" role="search">
           <button type="submit" aria-label="Tìm kiếm">${icon('search')}</button>
@@ -94,7 +121,7 @@ function masthead(root, active) {
     <div class="nav-bar">
       <nav class="shell sections-nav" aria-label="Chuyên mục">
         <a class="nav-home" href="${home}" aria-label="Trang chủ"${active === 'home' ? ' aria-current="page"' : ''}>${icon('home')}</a>
-        ${sectionLinks}
+        ${sectionItems.map(item => item.tab).join('')}
       </nav>
     </div>
   </header>`;
@@ -112,6 +139,8 @@ function footer() {
         <p>Điện thoại: <a href="tel:+842439431492">024 3943 1492</a></p>
         <p>Bài vở cộng tác: <a href="mailto:websitethegioidienanh@gmail.com">websitethegioidienanh@gmail.com</a></p>
       </address>
+      <p class="footer-rights">Chỉ được sao chép nội dung khi có sự đồng ý bằng văn bản.</p>
+      <p class="footer-follow">Theo dõi Tạp chí Thế Giới Điện Ảnh Online tại <a href="https://thegioidienanh.vn/">thegioidienanh.vn</a>.</p>
       <p class="footer-note">Bản xem trước giao diện</p>
     </div>
   </footer>`;
@@ -146,7 +175,8 @@ function line(label, level = 'h2', emblem = '') {
 function card(post, root = '', mode = 'row', short = false) {
   const title = short ? post.short || post.title : post.title;
   const summary = ['row', 'lead'].includes(mode) && (post.summary || post.deck);
-  return `<a class="story story--${mode}" href="${articleLink(post, root)}">
+  const tags = post.tags?.length ? ' data-search-tags="' + esc(post.tags.join(' ')) + '"' : '';
+  return `<a class="story story--${mode}" href="${articleLink(post, root)}"${tags}>
     <div class="story-media">${photo(post.thumbnail || post.image, root)}</div>
     <div class="story-text"><h3>${esc(title)}</h3>
     ${mode === 'overlay' && !post.short && post.deck ? '<p>' + esc(post.deck) + '</p>' : ''}
@@ -252,7 +282,16 @@ function articleBody(post, root) {
   return lead + content || '<p class="small">Nội dung bài viết đang được cập nhật.</p>';
 }
 
-function comments() {
+function tagsFor(post, root) {
+  if (!post.tags?.length) return '';
+  return `<nav class="article-tags" aria-label="Hashtag">
+    <span>Hashtag</span>
+    ${post.tags.map(tag => '<a href="' + root + 'tim-kiem.html?q=' + encodeURIComponent(tag) + '">' + esc(tag) + '</a>').join('')}
+  </nav>`;
+}
+
+function comments(root) {
+  const avatar = '<img class="comment-avatar" src="' + asset('comment-avatar', root) + '" width="36" height="36" loading="lazy" alt="">';
   return `<section class="comment-section" id="binh-luan" aria-labelledby="comment-heading">
     <h2 class="section-title" id="comment-heading"><span>Bình luận</span></h2>
     <form class="comment-form" data-comments hidden>
@@ -263,9 +302,10 @@ function comments() {
       <p role="status" class="comment-status"></p>
     </form>
     <ul class="comments-list" data-comment-list></ul>
+    <template id="comment-item"><li>${avatar}<p></p></li></template>
     <div class="sample-comments">
       <p class="small">Bình luận từ bản mẫu</p>
-      <ul class="comments-list">${review.comments.map(comment => '<li>' + esc(comment) + '</li>').join('')}</ul>
+      <ul class="comments-list">${review.comments.map(comment => '<li>' + avatar + '<p>' + esc(comment) + '</p></li>').join('')}</ul>
     </div>
   </section>`;
 }
@@ -280,7 +320,7 @@ function articlePage(post) {
   const sidebar = `<aside class="article-sidebar">
     <section>${line('Đang thịnh hành')}<div class="culture-list">${cards(trends,root,'square',true)}</div></section>
     ${related.length ? '<section>' + line('Bài viết liên quan') + '<div class="culture-list">' + cards(related,root,'square',true) + '</div></section>' : ''}
-    ${isReview ? '<section>' + line('Đề xuất') + '<a class="recommend" href="' + articleLink(postById('hon-dao-quen-lang'),root) + '">' + photo('forgotten-poster',root,{ alt:'Hòn Đảo Quên Lãng, poster phim' }) + '</a>' + promo(root) + '</section>' + comments() : ''}
+    ${isReview ? '<section>' + line('Đề xuất') + '<a class="recommend" href="' + articleLink(postById('hon-dao-quen-lang'),root) + '">' + photo('forgotten-poster',root,{ alt:'Hòn Đảo Quên Lãng, poster phim' }) + '</a>' + promo(root) + '</section>' + comments(root) : ''}
   </aside>`;
   const filmPhotoCredit = 'Hexed (Ảnh do Disney cung cấp)';
   const reviewBody = `<p class="intro">${esc(review.intro)}</p>
@@ -298,13 +338,16 @@ function articlePage(post) {
     <p>${esc(review.sections[1].paragraphs[0])}</p>
     ${figure('hexed-witches',root,'Ba phù thủy trong khu rừng',filmPhotoCredit)}
     <p>${esc(review.sections[1].paragraphs[1])}</p>
-    <details class="credits" open><summary>Thông tin phim ${icon('down')}</summary>
+    <details class="credits" open><summary>Xem thêm ${icon('down')}</summary>
       <div class="credits-inner">
         <p class="review-score" aria-label="4 trên 5 sao theo bản mẫu">★★★★☆</p>
         <p class="release">${esc(review.release)}</p>
         <div class="film-facts">
           ${figure('hexed-credits',root,'Poster chính thức của Hexed')}
-          <dl>${review.credits.map(([name,value]) => '<div><dt>' + esc(name) + '</dt><dd>' + esc(value) + '</dd></div>').join('')}</dl>
+          <div>
+            <dl>${review.credits.map(([name,value]) => '<div><dt>' + esc(name) + '</dt><dd>' + esc(value) + '</dd></div>').join('')}</dl>
+            ${tagsFor(post, root)}
+          </div>
         </div>
       </div>
     </details>`;
@@ -315,7 +358,7 @@ function articlePage(post) {
       <article>
         ${banner(post,root)}
         <div class="reading-grid">
-          <div class="article-body">${isReview ? reviewBody : articleBody(post, root)}</div>
+          <div class="article-body">${isReview ? reviewBody : articleBody(post, root) + tagsFor(post, root)}</div>
           ${sidebar}
         </div>
       </article>
@@ -325,7 +368,7 @@ function articlePage(post) {
 
 function listing(id) {
   const root = '../';
-  const filtered = posts.filter(post => id === 'moi-nhat' || post.category === id || post.topics?.includes(id));
+  const filtered = postsFor(id);
   return document({
     root, title:categories[id], description:'Bài viết trong chuyên mục ' + categories[id], active:id,
     main:`<main id="noi-dung" class="shell listing"><h1>${esc(categories[id])}</h1>
