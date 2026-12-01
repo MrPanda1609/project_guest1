@@ -1,25 +1,1194 @@
 [
-  {"id":"spider-verse","category":"dien-anh","title":"SPIDER-MAN: Beyond The Spider-Verse","deck":"Đã sẵn sàng cho cái kết hoành tráng nhất?","image":"spider","rail":"hero"},
-  {"id":"arcane","category":"truyen-hinh","title":"Arcane tham vọng đưa hoạt hình với chất lượng điện ảnh lên màn ảnh nhỏ","image":"arcane","rail":"highlight"},
-  {"id":"hon-dao-quen-lang","category":"dien-anh","title":"Hòn Đảo Quên Lãng","deck":"Siêu phẩm hoạt hình DreamWorks","image":"forgotten","rail":"highlight"},
-  {"id":"hexed","category":"dien-anh","title":"Đánh giá phim ‘Hexed’","deck":"Tác phẩm yếu nhất của Disney trong một năm tuyệt vời của phim hoạt hình","short":"Hexed gây tranh cãi trước thềm ra mắt","image":"hexed","thumbnail":"hexed-magic","author":"Trần Vũ Ngân","rail":"highlight","tags":["Hoạt hình","Điện ảnh","Hexed","Disney","Walt Disney Animation"]},
-  {"id":"dead-end-job","category":"truyen-hinh","title":"‘Dead-End Job’ vượt ‘Hoàng hậu tái hôn’ tại thị trường Hàn Quốc","image":"dead-end","rail":"tv"},
-  {"id":"phim-han","category":"truyen-hinh","title":"Phim Hàn gây sốt toàn cầu: Nam chính diễn xuất xuất thần, từng giây đều khiến khán giả nghẹt thở","image":"kdrama","rail":"tv"},
-  {"id":"hom-nay-troi-do-mua-bong-may","category":"truyen-hinh","title":"Dương Siêu Việt, Đổng Tư Thành nhận lời khen trong ‘Hôm nay trời đổ mưa bóng mây’","image":"rain","rail":"tv"},
-  {"id":"disney-truyen-hinh-han-quoc","category":"truyen-hinh","title":"Disney+ đặt cược lớn vào truyền hình Hàn Quốc","summary":"Sau thành công của ‘Hoàng hậu tái hôn’, Disney+ đặt cược lớn vào phim truyền hình Hàn Quốc năm 2027.","image":"disney-korea","rail":"tv-lead"},
-  {"id":"one-piece-god-valley","category":"dien-anh","title":"One Piece công bố anime chiếu rạp về God Valley, ra mắt năm 2027","summary":"Phim điện ảnh thứ 15 của One Piece sẽ khai thác biến cố God Valley, nơi Roger và Garp từng liên thủ đối đầu Rocks.","image":"one-piece","rail":"film"},
-  {"id":"minions","category":"dien-anh","title":"Hoạt hình Minions: ‘Cỗ máy in tiền’ bị Hollywood ghẻ lạnh","summary":"Loạt phim có doanh thu phòng vé lớn, song hiếm khi được giới phê bình và các giải thưởng lớn ghi nhận.","image":"minions","rail":"film"},
-  {"id":"doraemon-45","category":"dien-anh","title":"‘Doraemon 45’: Trí tuệ nhân tạo học cách yêu thương","summary":"Khi đồng hành cùng nhóm Nobita dưới đại dương, xe Buggy từ một cỗ máy vô tri dần biết cảm thông.","image":"doraemon","rail":"film"},
-  {"id":"shin-cau-be-but-chi","category":"dien-anh","title":"‘Shin – Cậu bé bút chì’ trở lại màn ảnh rộng với cuộc phiêu lưu kỳ bí","summary":"‘Kỳ Nghỉ Yêu Quái Của Tớ’ tiếp nối loạt phim Shin – Cậu bé bút chì. Poster và trailer đã được công bố theo nội dung mẫu.","image":"shin","rail":"film"},
-  {"id":"conan-movie-29","category":"dien-anh","title":"Conan Movie 29 lập kỷ lục doanh thu mở màn nhưng gây tranh cãi","summary":"Bài viết điểm lại doanh thu chiếu sớm và những ý kiến trái chiều quanh phần phim mới.","image":"conan","rail":"film"},
-  {"id":"mackenyu-mashle","category":"van-hoa-giai-tri","topics":["sao"],"title":"Mackenyu chưa gì đã gây cười trong tạo hình của phim mới ‘Mashle’ live-action","image":"mashle","rail":"culture"},
-  {"id":"spider-verse-tre-hen","category":"van-hoa-giai-tri","title":"Tại sao Spider-Man: Beyond the Spider-Verse lại trễ hẹn với khán giả?","image":"spider-mask","rail":"culture"},
-  {"id":"toy-story-tiep-tuc","category":"van-hoa-giai-tri","title":"Toy Story sẽ tiếp tục ra rạp đến phần 100?","image":"toy-story","rail":"culture"},
-  {"id":"oscar-2027-hoat-hinh","category":"van-hoa-giai-tri","topics":["oscar"],"title":"Oscar 2027: Hoạt hình không còn là thế giới riêng cho trẻ em","image":"oscar","rail":"culture"},
-  {"id":"tangled-live-action","category":"van-hoa-giai-tri","title":"Live-action Tangled ấn định ngày khởi chiếu tháng 3/2028","image":"tangled","rail":"culture"},
-  {"id":"disney-va-ky-uc","category":"van-hoa-giai-tri","title":"Disney từng tạo ra tuổi thơ cho nhiều thế hệ, còn hiện tại chỉ biết bán lại ký ức?","image":"castle","rail":"picks"},
-  {"id":"phao-hoa-luc-binh-minh","category":"dien-anh","title":"Yoshitoshi Shinomiya dành 8 năm để hoàn thiện ‘Pháo hoa lúc bình minh’","image":"dawn","rail":"picks"},
-  {"id":"quy-an-tang-ho-tinh","category":"dien-anh","title":"‘Quỷ ăn tạng 4: Hổ Tinh’ gây sốt mạng xã hội với loạt hoạt động quảng bá độc lạ","image":"ho-tinh","rail":"picks"},
-  {"id":"hexed-phim-hoat-hinh-moi","category":"dien-anh","title":"‘Hexed’ – Bộ phim hoạt hình hoàn toàn mới từ Walt Disney Animation Studios","image":"hexed-world","rail":"related"},
-  {"id":"disney-gap-kho-voi-hexed","category":"dien-anh","title":"Disney gặp khó với ‘Hexed’ trước giờ ra mắt công chúng","image":"hexed-moon","rail":"related"}
+  {
+    "id": "spider-verse",
+    "category": "dien-anh",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "deck": "Miles Morales đi tìm cái kết của riêng mình",
+    "image": "spider",
+    "rail": "hero",
+    "summary": "Sau khi đối đầu với Hội Người Nhện, Miles Morales vẫn phải tìm đường về Brooklyn để cứu cha mình. Sony Pictures Animation công bố ngày chiếu phần ba là 18/6/2027.",
+    "body": [
+      {
+        "paragraph": "Ở cuối Across the Spider-Verse, Miles Morales thoát khỏi Hội Người Nhện rồi nhận ra mình đã đến nhầm thế giới. Phần ba bắt đầu khi cậu vẫn còn ở xa Brooklyn và phải tìm đường về trước khi tai họa ập đến với cha mình."
+      },
+      {
+        "heading": "Đường về Brooklyn"
+      },
+      {
+        "paragraph": "Miguel O’Hara, thủ lĩnh Hội Người Nhện, tin rằng có những mất mát phải xảy ra để các vũ trụ tồn tại. Với Miles, lý thuyết ấy đồng nghĩa với việc đứng nhìn một người thân gặp nguy hiểm. Across đẩy cậu vào thế đối đầu với những người vốn hiểu rõ nhất trách nhiệm của một Spider-Man. Từ đó, chuyện trở về Brooklyn có sức nặng ngang với cuộc chạy trốn qua hàng loạt thế giới."
+      },
+      {
+        "image": "spider-mask",
+        "alt": "Đôi mắt trên mặt nạ Spider-Man với viền đỏ và các vệt màu lệch nhau",
+        "caption": "Minh họa mặt nạ Spider-Man với hiệu ứng lệch màu trong bộ thiết kế.",
+        "size": [
+          800,
+          781
+        ]
+      },
+      {
+        "paragraph": "Từ Into the Spider-Verse, Sony Pictures Imageworks đã khai thác các tư thế và nét vẽ của truyện tranh để chuyển tải cảm giác đu dây giữa thành phố. Across mở rộng cách làm ấy bằng những thế giới có diện mạo riêng. Khi phần ba theo chân Miles tìm cách cứu cha, những khung hình ở Brooklyn sẽ đưa câu chuyện trở lại nơi mọi chuyện bắt đầu, với gia đình Miles và khu phố cậu biết rõ nhất."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sony Pictures Animation · Beyond the Spider-Verse",
+        "url": "https://www.sonypicturesanimation.com/index.php/projects/films/spider-man-beyond-spider-verse"
+      },
+      {
+        "label": "Sony Pictures · Across the Spider-Verse",
+        "url": "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+      },
+      {
+        "label": "Sony Pictures Imageworks · Into the Spider-Verse",
+        "url": "https://www.imageworks.com/our-craft/feature-animation/movies/spider-man-spider-verse"
+      }
+    ]
+  },
+  {
+    "id": "arcane",
+    "category": "truyen-hinh",
+    "title": "Arcane kể chuyện bằng màu sắc và ánh sáng",
+    "image": "arcane",
+    "rail": "highlight",
+    "summary": "Từ mái tóc của Vi đến thứ ánh sáng lạnh ở võ đài, Fortiche dùng những thay đổi nhỏ để kể về hai chị em lớn lên giữa xung đột Piltover và Zaun.",
+    "body": [
+      {
+        "paragraph": "Trong mùa hai Arcane, Vi nhuộm tóc đen và dành đêm này qua đêm khác trên võ đài. Ánh đèn trắng gắt đến mức khuôn mặt cô như mất màu. Cảnh ấy chỉ cần vài chi tiết để kể Vi đã sống ra sao sau những rạn nứt với Jinx và Caitlyn. Trong cuộc trao đổi với Netflix Tudum, ê-kíp Fortiche cho biết họ đã chủ động giấu những nét dễ nhận ra của Vi, từ màu tóc đến hình xăm."
+      },
+      {
+        "heading": "Diện mạo thay đổi theo nhân vật"
+      },
+      {
+        "paragraph": "Vi và Jinx lớn lên cùng nhau ở Zaun. Khi họ bị kéo về hai phía của cuộc xung đột với Piltover, Fortiche để cả dáng vẻ nhân vật thay đổi theo. Trên võ đài, những quầng tối quanh mắt Vi khiến cô trông mệt mỏi ngay cả giữa lúc cô vẫn lao vào đối thủ. Cách dùng ánh sáng ấy cho người xem đủ thời gian nhận ra cô đang kiệt sức, trong một đoạn phim có rất ít khoảng lặng."
+      },
+      {
+        "image": "arcane-jinx-gamescom",
+        "alt": "Người tham dự Gamescom 2025 hóa trang thành Jinx trong Arcane",
+        "caption": "Một tạo hình Jinx tại Gamescom 2025.",
+        "credit": {
+          "name": "Dulamas",
+          "url": "https://commons.wikimedia.org/wiki/File:Gamescom_2025_Jinx_Arcane.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          810,
+          1080
+        ]
+      },
+      {
+        "paragraph": "Arcane lấy nhân vật từ Liên Minh Huyền Thoại và dành hai mùa cho quãng đời của họ trước khi trở thành những vị tướng quen thuộc trong trò chơi. Người từng chơi có thể nhận ra găng tay của Vi ngay. Trên sàn đấu, Vi xuất hiện với tóc đen và hình xăm bị che đi."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Netflix Tudum · Hậu trường mùa hai Arcane",
+        "url": "https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes"
+      },
+      {
+        "label": "Netflix Tudum · Nhân vật và bối cảnh Arcane",
+        "url": "https://www.netflix.com/tudum/articles/arcane-season-2-release-date-photos"
+      }
+    ]
+  },
+  {
+    "id": "hon-dao-quen-lang",
+    "category": "dien-anh",
+    "title": "Hòn Đảo Quên Lãng",
+    "deck": "Một đêm trước khi hai người bạn chia tay",
+    "image": "forgotten",
+    "rail": "highlight",
+    "summary": "Trong phim của DreamWorks, Jo và Raissa lạc đến hòn đảo của những sinh vật trong truyện kể Philippines. Để trở về, hai cô có thể phải đánh đổi ký ức về tình bạn.",
+    "body": [
+      {
+        "paragraph": "Jo và Raissa đã chơi với nhau từ hồi tiểu học. Sau lễ tốt nghiệp, hai cô gái sắp đi hai hướng, nên họ dành đêm cuối để ăn mừng cùng nhau. Đó cũng là đêm cả hai tìm thấy cánh cổng dẫn đến Nakali, hòn đảo của những sinh vật mà gia đình họ vẫn kể. Trong Hòn Đảo Quên Lãng, cuộc chia tay còn dang dở vì Jo và Raissa phát hiện cái giá của đường về là ký ức về tình bạn của họ."
+      },
+      {
+        "heading": "Những câu chuyện có từ trước chuyến đi"
+      },
+      {
+        "paragraph": "H.E.R. lồng tiếng cho Jo, còn Liza Soberano vào vai Raissa. Hai người bạn gặp Raww, một chú chó biết biến hình, tốt bụng nhưng vụng về, rồi phải đối mặt với Manananggal do Lea Salonga lồng tiếng. Hai đạo diễn Joel Crawford và Januel Mercado để các nhân vật bước vào một nơi tưởng chừng đã quen thuộc qua chuyện kể. Vừa đặt chân đến Nakali, họ đã phải tự đoán xem ai có thể giúp mình."
+      },
+      {
+        "image": "forgotten-poster",
+        "alt": "Áp phích Hòn Đảo Quên Lãng với Jo và Raissa ngồi trên mui xe",
+        "caption": "Áp phích tiếng Việt của Hòn Đảo Quên Lãng trong bộ thiết kế.",
+        "size": [
+          750,
+          1125
+        ]
+      },
+      {
+        "paragraph": "Hòn đảo đẩy nỗi lo trước lễ chia tay đến một tình huống có thể nhìn thấy được. Ngoài đời, hai người bạn có thể dần thôi hỏi han nhau khi cuộc sống đổi khác. Ở Nakali, họ có thể quên luôn lý do từng muốn giữ liên lạc. Bởi vậy, chuyện giữ lại những kỷ niệm nhỏ từ thời đi học có ý nghĩa cụ thể hơn hẳn chuyện tìm thêm một lối ra khỏi đảo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DreamWorks Animation · Forgotten Island",
+        "url": "https://www.dreamworks.com/movies/forgotten-island"
+      },
+      {
+        "label": "BHD Star · Hòn Đảo Quên Lãng",
+        "url": "https://www.bhdstar.vn/phim/forgotten-island-hon-dao-quen-lang/"
+      }
+    ]
+  },
+  {
+    "id": "hexed",
+    "category": "dien-anh",
+    "title": "Đánh giá phim ‘Hexed’",
+    "deck": "Tác phẩm yếu nhất của Disney trong một năm tuyệt vời của phim hoạt hình",
+    "short": "Hexed gây tranh cãi trước thềm ra mắt",
+    "image": "hexed",
+    "thumbnail": "hexed-magic",
+    "author": "Trần Vũ Ngân",
+    "rail": "highlight",
+    "tags": [
+      "Hoạt hình",
+      "Điện ảnh",
+      "Hexed",
+      "Disney",
+      "Walt Disney Animation"
+    ]
+  },
+  {
+    "id": "dead-end-job",
+    "category": "truyen-hinh",
+    "title": "Dead-End Job đứng đầu bảng phim bộ không nói tiếng Anh của Netflix",
+    "image": "dead-end",
+    "rail": "tv",
+    "short": "Dead-End Job dẫn đầu bảng phim bộ không nói tiếng Anh",
+    "summary": "Phim kinh dị Hàn Quốc đạt 8,7 triệu lượt xem trong tuần 2–8/11/2026. Lee Jae-wook vào vai một thanh niên nhận những ca làm thêm có mức lương cao đến đáng ngờ.",
+    "body": [
+      {
+        "paragraph": "Một ca trực ở cửa hàng tiện lợi trả gấp 50 lần lương tối thiểu. Với Byeon Hyeok-jun (Lee Jae-wook), người đang ngập trong nợ, lời mời ấy đáng để liều. Tập mở màn của Dead-End Job bắt đầu từ một quyết định như vậy. Đến công việc kế tiếp, anh được giao một nội quy kỳ quặc hơn hẳn. Dù có chuyện gì xảy ra, anh vẫn phải để mắt đến gã hề đi cùng."
+      },
+      {
+        "paragraph": "Phim lên Netflix ngày 30/10/2026. Theo Netflix, Dead-End Job đứng đầu bảng phim bộ không nói tiếng Anh toàn cầu trong tuần 2–8/11 với 8,7 triệu lượt xem. Cùng thời điểm, Hoàng hậu tái hôn lập kỷ lục ra mắt riêng trên Disney+ trong ba ngày đầu. Netflix tính lượt xem trong một tuần, còn kỷ lục của Disney+ lấy ba ngày kể từ lúc phát hành."
+      },
+      {
+        "image": "tv-dead-end-busan",
+        "alt": "Busan Cinema Center trong kỳ Liên hoan phim quốc tế Busan năm 2020",
+        "caption": "Busan Cinema Center tại kỳ liên hoan năm 2020. Dead-End Job có suất chiếu ra mắt tại Liên hoan phim quốc tế Busan năm 2026.",
+        "credit": {
+          "name": "밥풀떼기",
+          "url": "https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_at_BIFF_2020_-_13.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          1200,
+          675
+        ]
+      },
+      {
+        "heading": "Những nội quy trong ca làm"
+      },
+      {
+        "paragraph": "Đạo diễn Kim Da-min đổi địa điểm và luật chơi theo từng ca. Một nhân viên rạp chiếu do Kim Min-ha thủ vai gặp những vị khách lạ, rồi thấy ký ức kinh hoàng lặp lại trên màn ảnh. Ko Min-si vào vai người tự giới thiệu là nhân viên một viện phòng ngừa tai nạn lao động và bắt đầu dò hỏi về công việc của Hyeok-jun. Mỗi lần công ty môi giới đưa ra thêm một mức lương hấp dẫn, câu hỏi đặt ra là người nhận việc phải đánh đổi bao nhiêu mới được trả chừng ấy."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Netflix Tudum · Bảng xếp hạng tuần 2–8/11/2026",
+        "url": "https://www.netflix.com/tudum/articles/top-10-november-2-2026"
+      },
+      {
+        "label": "Netflix · Thông báo lịch phát hành",
+        "url": "https://about.netflix.com/en/news/dead-end-job-sets-october-30-premiere-drops-teaser-trailer-and-poster"
+      },
+      {
+        "label": "Liên hoan phim quốc tế Busan · Hồ sơ Dead-End Job",
+        "url": "https://www.biff.kr/eng/html/program/prog_view.asp?c_idx=439&idx=91114"
+      },
+      {
+        "label": "Disney+ UK Press · Số liệu ra mắt Hoàng hậu tái hôn",
+        "url": "https://press.disney.co.uk/news/romantic-epic-the-remarried-empress-becomes-the-most-viewed-local-original-premiere-of-all-time-on-disney-plus-globally"
+      }
+    ]
+  },
+  {
+    "id": "phim-han",
+    "category": "truyen-hinh",
+    "title": "Con đường buồn đau lần theo một vụ án từ Tokyo đến Seoul",
+    "image": "kdrama",
+    "rail": "tv",
+    "short": "Con đường buồn đau và vụ án xuyên biên giới",
+    "summary": "Son Suk-ku và Eita Nagayama đóng hai điều tra viên buộc phải hợp tác trong phim trinh thám Hàn Quốc lấy bối cảnh World Cup 2002.",
+    "body": [
+      {
+        "paragraph": "Giữa kỳ World Cup 2002, một thi thể với tay chân bị bẻ quặt được tìm thấy ở Tokyo. Điều tra viên Hiroshi Inose (Eita Nagayama) có lý do để nghi ngờ Kim Seok (Son Suk-ku), một cảnh sát từ Seoul xuất hiện quanh vụ án. Rồi một thông điệp từ hiện trường lan truyền trên mạng. Hai người sớm nhận ra họ cần đến những manh mối mà phía bên kia đang giữ."
+      },
+      {
+        "paragraph": "Trailer của Con đường buồn đau có cả cảnh hai người lao vào đánh nhau. Ngoài những màn đối đầu, phần thoại tiếng Hàn và tiếng Nhật còn cho thấy mỗi người đã quen làm việc trong một môi trường khác nhau. Cảnh Kim Seok đề nghị hợp tác rồi bị từ chối cho thấy khoảng cách giữa họ ngay từ đầu. Đề nghị ấy hợp lý với Kim Seok, còn Inose chỉ muốn bắt được hung thủ."
+      },
+      {
+        "image": "tv-blue-road-son-suk-ku",
+        "alt": "Diễn viên Son Suk-ku tại buổi trò chuyện về Con đường buồn đau ở Liên hoan phim quốc tế Busan",
+        "caption": "Son Suk-ku tại buổi trò chuyện về Con đường buồn đau ở Liên hoan phim quốc tế Busan năm 2026.",
+        "credit": {
+          "name": "Arielaortizb",
+          "url": "https://commons.wikimedia.org/wiki/File:Actor_Son_Suk-ku_at_2026_Busan_International_Film_Festival_06.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          865,
+          1080
+        ]
+      },
+      {
+        "heading": "Một vụ án giữa mùa World Cup"
+      },
+      {
+        "paragraph": "Đạo diễn Han Jun-hee đặt cuộc điều tra vào thời điểm Hàn Quốc và Nhật Bản cùng đăng cai World Cup. Trong những hình ảnh mở đầu, các cổ động viên áo đỏ xuống đường giữa lúc vụ án kéo hai sở cảnh sát vào cùng một hồ sơ. Cuộc truy tìm sau đó còn đi tới Trung Á. Phim chuyển thể từ truyện tranh hợp tác Hàn–Nhật và lên Netflix ngày 20/11/2026. Quan hệ giữa hai điều tra viên đã có sẵn một mâu thuẫn đủ để kéo người xem theo vụ án. Họ cần nhau để đi tiếp, trong khi chẳng ai chắc người kia đã nói hết những gì mình biết."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Netflix Việt Nam · Con đường buồn đau",
+        "url": "https://www.netflix.com/vn/title/81941626"
+      },
+      {
+        "label": "Netflix Newsroom · Trailer chính thức",
+        "url": "https://about.netflix.com/en/news/main-trailer-of-the-blue-road-sees-son-suk-ku-and-eita-nagayama-team-up-on-a-gruesome-cross-border-murder-investigation"
+      },
+      {
+        "label": "Liên hoan phim quốc tế Busan · Chương trình On Screen",
+        "url": "https://www.biff.kr/eng/html/program/prog_all_list.asp?allYear=2026&mode=list"
+      }
+    ]
+  },
+  {
+    "id": "hom-nay-troi-do-mua-bong-may",
+    "category": "truyen-hinh",
+    "title": "Dương Siêu Việt và Đổng Tư Thành đóng cặp trong Hôm nay trời đổ mưa bóng mây",
+    "image": "rain",
+    "rail": "tv",
+    "short": "Dương Siêu Việt và Đổng Tư Thành trong Hôm nay trời đổ mưa bóng mây",
+    "summary": "Một suất học bổng đưa hai sinh viên đến gần nhau trong phim tình cảm của Dương Siêu Việt và Đổng Tư Thành.",
+    "body": [
+      {
+        "paragraph": "Trịnh Vũ (Dương Siêu Việt) vào đại học với một việc cần giải quyết ngay. Gia đình cô đang mắc nợ, còn suất học bổng có thể giúp cô bớt chật vật. Đối thủ của cô là Trần Nghiễn Châu (Đổng Tư Thành), bạn học có thành tích đủ tốt để khiến mỗi kỳ đánh giá trở nên quan trọng. Sự gần gũi của họ bắt đầu khi cả hai vẫn đang tranh cùng một cơ hội."
+      },
+      {
+        "paragraph": "Chuyện cạnh tranh học bổng hợp với một phim tình cảm tuổi đại học vì nó cho hai người một lý do để gặp lại nhau. Trịnh Vũ có thể quý Nghiễn Châu mà vẫn phải tính xem mình cần điểm số thế nào để giữ cơ hội. Cuộc sống bên ngoài giảng đường cũng còn đó. Cùng một kết quả học tập có thể là tin vui với người này và khiến người kia phải tìm cách trang trải cho học kỳ tới."
+      },
+      {
+        "image": "tv-rain-duong-sieu-viet",
+        "alt": "Dương Siêu Việt giao lưu với người hâm mộ tại sự kiện Space7 năm 2019",
+        "caption": "Dương Siêu Việt, người vào vai sinh viên Trịnh Vũ, tại sự kiện Space7 năm 2019.",
+        "credit": {
+          "name": "李憨憨",
+          "url": "https://commons.wikimedia.org/wiki/File:191108_Yang_Chaoyue_at_Space7_Brand_Event_08.jpg",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          608,
+          1080
+        ]
+      },
+      {
+        "heading": "Chuyện tình trong những ngày đi học"
+      },
+      {
+        "paragraph": "Mango TV giới thiệu cả một lần hai nhân vật gặp mưa bóng mây ở công viên giải trí. Khoảnh khắc ấy ở khá xa giảng đường, nơi Trịnh Vũ và Nghiễn Châu chủ yếu nhìn nhau như hai cái tên trên bảng điểm. Với Dương Siêu Việt và Đổng Tư Thành, bài toán của cặp vai chính nằm ở sự thay đổi ấy. Sau khi đã khiến người xem tin rằng cả hai đều muốn thắng, bộ phim cần cho họ thời gian để nhận ra đối phương cũng có những việc khó nói."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Netflix Việt Nam · Hôm nay trời đổ mưa bóng mây",
+        "url": "https://www.netflix.com/vn/title/83112494"
+      },
+      {
+        "label": "Mango TV · Trang phim",
+        "url": "https://www.mgtv.com/h/817372.html"
+      },
+      {
+        "label": "Mango TV · Trích đoạn ở công viên giải trí",
+        "url": "https://www.mgtv.com/h/817372/23887681.html"
+      }
+    ]
+  },
+  {
+    "id": "disney-truyen-hinh-han-quoc",
+    "category": "truyen-hinh",
+    "title": "Disney+ mở rộng danh mục phim và chương trình Hàn Quốc",
+    "summary": "Sau kỷ lục ra mắt của Hoàng hậu tái hôn, Disney+ giới thiệu các dự án Hàn Quốc cho năm 2027, trong đó có phim điệp viên The Koreans và mùa mới của Battle of Fates.",
+    "image": "disney-korea",
+    "rail": "tv-lead",
+    "short": "Disney+ mở rộng danh mục phim Hàn Quốc",
+    "body": [
+      {
+        "paragraph": "Disney+ có thêm một lý do để mang phim Hàn Quốc ra nhiều thị trường cùng lúc. Công ty cho biết Hoàng hậu tái hôn, phim cung đình có Shin Min-a đóng chính, đạt lượt xem ra mắt cao nhất trong nhóm tác phẩm gốc sản xuất tại địa phương của dịch vụ tính trên toàn cầu. Kỷ lục dựa trên ba ngày đầu sau khi phim lên sóng ngày 3/11/2026."
+      },
+      {
+        "paragraph": "Bộ phim lấy chất liệu từ tiểu thuyết mạng đã được chuyển thể thành webtoon. Shin Min-a vào vai Navier, một hoàng hậu phải tìm cách giữ quyền tự quyết khi cuộc hôn nhân với hoàng đế Sovieshu đổ vỡ. Tình thế của Navier đủ dễ theo dõi với người lần đầu biết đến câu chuyện. Độc giả đã theo bộ truyện thì có dịp nhìn lại những nhân vật quen thuộc qua diễn xuất và phục trang."
+      },
+      {
+        "image": "tv-disney-shin-min-a",
+        "alt": "Diễn viên Shin Min-a tại sự kiện ra mắt sản phẩm LG năm 2009",
+        "caption": "Shin Min-a, người đóng vai hoàng hậu Navier, tại một sự kiện năm 2009.",
+        "credit": {
+          "name": "LG전자",
+          "url": "https://commons.wikimedia.org/wiki/File:Shin_Min_A.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          721,
+          1080
+        ]
+      },
+      {
+        "heading": "Từ cung đình sang phim điệp viên"
+      },
+      {
+        "paragraph": "Tại buổi công bố ở Seoul ngày 18/11, Disney+ giới thiệu The Koreans, bản chuyển thể từ series Mỹ The Americans với Lee Byung-hun và Han Ji-min. Danh mục còn có phim hình sự Code và mùa hai của chương trình Battle of Fates. Cùng với Hoàng hậu tái hôn, những tựa này cho thấy nội dung đi qua biên giới theo nhiều hướng. Một truyện mạng Hàn Quốc đi ra thế giới, một phim điệp viên Mỹ được làm lại cho khán giả Hàn Quốc, còn Battle of Fates đã có bản chuyển thể của Anh trong quá trình sản xuất."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Disney+ UK Press · Kỷ lục ra mắt của Hoàng hậu tái hôn",
+        "url": "https://press.disney.co.uk/news/romantic-epic-the-remarried-empress-becomes-the-most-viewed-local-original-premiere-of-all-time-on-disney-plus-globally"
+      },
+      {
+        "label": "The Walt Disney Company · Giới thiệu Hoàng hậu tái hôn",
+        "url": "https://thewaltdisneycompany.com/news/remarried-empress-early-premiere/"
+      },
+      {
+        "label": "Yonhap · Các dự án Disney+ công bố tại Seoul ngày 18/11",
+        "url": "https://en.yna.co.kr/view/AEN20261118006600315"
+      }
+    ]
+  },
+  {
+    "id": "one-piece-god-valley",
+    "category": "dien-anh",
+    "title": "One Piece Film God Valley ra rạp Nhật Bản vào hè 2027",
+    "summary": "Toei Animation công bố phim điện ảnh mới của One Piece tại sự kiện One Piece Day. God Valley là hòn đảo gắn với quá khứ của Kuma và cuộc đối đầu có mặt Roger, Garp cùng băng Rocks.",
+    "image": "one-piece",
+    "rail": "film",
+    "body": [
+      {
+        "paragraph": "Khi sân khấu chính của One Piece Day ở Makuhari Messe vừa khép lại, đoạn giới thiệu ngắn trên màn hình nhắc đến God Valley. Toei Animation chọn dịp này để công bố phim điện ảnh mới, lần đầu kể từ One Piece Film Red, và đưa phim vào lịch chiếu tại Nhật Bản mùa hè 2027. Cũng trong năm đó, manga của Eiichiro Oda tròn 30 năm kể từ ngày bắt đầu đăng trên Weekly Shonen Jump."
+      },
+      {
+        "paragraph": "Độc giả One Piece đã nghe đến God Valley từ rất lâu trước khi nhìn rõ hòn đảo này. Một lối vào câu chuyện là hồi ức của Bartholomew Kuma. Anime dành tập 1129 cho quá khứ của ông, rồi tiếp tục ở tập 1130 với cuộc săn người mà giới Thiên Long Nhân tổ chức tại God Valley. Nhìn từ chỗ Kuma đứng, biến cố từng được kể như một cuộc đụng độ giữa những tên tuổi lớn bắt đầu bằng việc tìm cách sống sót."
+      },
+      {
+        "image": "one-piece-cosplay-yokohama",
+        "alt": "Nhóm người hâm mộ hóa trang thành các nhân vật One Piece ở Yokohama",
+        "caption": "Một nhóm người hâm mộ One Piece tại Yokohama, Nhật Bản, năm 2005.",
+        "credit": {
+          "name": "Carter McKendry",
+          "url": "https://commons.wikimedia.org/wiki/File:One_Piece_cosplayers_in_Yokohama_20050703.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          533,
+          800
+        ]
+      },
+      {
+        "heading": "Từ ký ức của Kuma đến cuộc đối đầu trên đảo"
+      },
+      {
+        "paragraph": "Shueisha phát hành tập 114 tại Nhật ngày 4/3/2026. Tập truyện gồm 11 chương, từ 1156 đến 1166, và lấy chính sự kiện God Valley làm nhan đề. Băng Rocks, Garp thời trẻ và Roger đều xuất hiện trong phần quá khứ được Eiichiro Oda kể lại. Với những ai vốn quen nhìn Roger qua các câu chuyện về Vua Hải Tặc, đây là dịp thấy ông ở một thời điểm mà kết cục vẫn còn bỏ ngỏ đối với các nhân vật trên đảo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Toei Animation công bố One Piece Film God Valley",
+        "url": "https://corp.toei-anim.co.jp/ja/press/press8150009092261787565.html"
+      },
+      {
+        "label": "One Piece · Shueisha công bố tập 114",
+        "url": "https://one-piece.com/news/78008/index.html"
+      },
+      {
+        "label": "One Piece · Tập 1129, quá khứ của Kuma",
+        "url": "https://one-piece.com/anime/72748/index.html"
+      },
+      {
+        "label": "One Piece · Tập 1130, biến cố God Valley",
+        "url": "https://one-piece.com/anime/72881/index.html"
+      }
+    ]
+  },
+  {
+    "id": "minions",
+    "category": "dien-anh",
+    "title": "Khi Minions mất việc vì Hollywood biết nói",
+    "summary": "Trong Minions & Quái Vật, James và Henry tình cờ thành sao phim câm rồi gặp rắc rối khi các hãng phim bắt đầu thu lời thoại.",
+    "image": "minions",
+    "rail": "film",
+    "body": [
+      {
+        "paragraph": "James và Henry có được vai diễn đầu tiên vì đi lạc vào một phim trường. Chuyện xảy ra ở Hollywood thập niên 1920, khi vẻ ngơ ngác trước ống kính vẫn có thể đưa một nhóm Minions thành ngôi sao. Khán giả trong phim bắt chước cả kính bảo hộ lẫn quần yếm của họ. Đến lúc phim có tiếng xuất hiện, nhóm đã quen chọc cười khán giả bằng điệu bộ lại vấp phải một yêu cầu rất đơn giản là đọc lời thoại trong kịch bản."
+      },
+      {
+        "heading": "Tự làm phim quái vật"
+      },
+      {
+        "paragraph": "Minions & Quái Vật lấy tiếng Minionese làm trò đùa với lịch sử điện ảnh. Thứ ngôn ngữ vốn chưa bao giờ gây trở ngại khi các nhân vật gây cười bằng điệu bộ nay khiến họ mất việc. James và Henry bèn quay phim riêng. Cuốn sách phép của một ông chủ cũ giúp họ gọi được quái vật tới đóng vai phản diện, một cách tuyển diễn viên tiện lợi cho đến khi cả đám quái vật tràn ra ngoài."
+      },
+      {
+        "image": "minion-mayhem-orlando",
+        "alt": "Khu trò chơi Despicable Me Minion Mayhem ở Universal Studios Orlando",
+        "caption": "Khu trò chơi Despicable Me Minion Mayhem tại Universal Studios Orlando.",
+        "credit": {
+          "name": "Paulo Guereta",
+          "url": "https://commons.wikimedia.org/wiki/File:Despicable_Me_Minion_Mayhem_at_Universal_Studios,_Orlando_(37491242606).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          1200,
+          800
+        ]
+      },
+      {
+        "paragraph": "Trong Minions năm 2015, Kevin, Stuart và Bob lặn lội đi tìm một ác nhân để phục vụ. Đến lượt James và Henry, hai nhân vật mới đã có việc mình muốn làm ngay cả khi cả nhóm vẫn quen đi tìm chủ. Sự thay đổi đó cho phép Illumination kể nhiều chuyện hậu trường hơn. Một bộ phim quái vật dang dở cũng đủ để đặt họ vào cả hai vai, người gây ra tai họa và người phải dọn dẹp sau buổi quay."
+      },
+      {
+        "heading": "Từ vai phụ đến loạt phim riêng"
+      },
+      {
+        "paragraph": "Ngoài màn ảnh, những nhân vật từng làm tay sai cho Gru đã có loạt phim riêng. Theo The Numbers, Minions năm 2015 thu khoảng 1,16 tỷ USD trên toàn cầu, còn Minions & Quái Vật đạt khoảng 531 triệu USD. Trong lịch sử của thương hiệu, Despicable Me 2 từng có hai đề cử Oscar, cho Phim hoạt hình dài và ca khúc Happy. Cả hai đề cử đều đến trước khi Minions tách thành loạt phim riêng."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Illumination · Minions & Monsters",
+        "url": "https://www.illumination.com/movie/minions-monsters/"
+      },
+      {
+        "label": "Illumination · Minions (2015)",
+        "url": "https://www.illumination.com/movie/minions/"
+      },
+      {
+        "label": "Galaxy Cinema · Minions & Quái Vật",
+        "url": "https://www.galaxycine.vn/phim/minions--monsters/"
+      },
+      {
+        "label": "The Numbers thống kê doanh thu loạt phim Minions",
+        "url": "https://www.the-numbers.com/movies/franchise/Minions"
+      },
+      {
+        "label": "Viện Hàn lâm công bố đề cử Oscar 2014",
+        "url": "https://www.oscars.org/oscars/ceremonies/2014"
+      }
+    ]
+  },
+  {
+    "id": "doraemon-45",
+    "category": "dien-anh",
+    "title": "Doraemon 45 và chuyến đi của chiếc xe Buggy",
+    "summary": "Trong bản làm mới Nobita và Lâu Đài Dưới Đáy Biển, một chiếc xe biết nói dần trở thành bạn đồng hành của nhóm Nobita.",
+    "image": "doraemon",
+    "rail": "film",
+    "body": [
+      {
+        "paragraph": "Hè này đi biển hay lên núi? Câu hỏi nhỏ ấy khiến nhóm Nobita tranh luận mãi, cho đến khi Doraemon đề nghị cắm trại ngay giữa đại dương. Đèn pin thích nghi giúp cả nhóm sinh hoạt dưới nước, còn Buggy chở họ đi dưới đáy biển. Phiên bản mới của Nobita và Lâu Đài Dưới Đáy Biển, phần phim thứ 45, trở lại chuyến cắm trại từng được đưa lên màn ảnh năm 1983."
+      },
+      {
+        "image": "doraemon-turtle-okinawa",
+        "alt": "Một con rùa xanh bơi ngay trên đáy biển gần thành phố Naha, Okinawa",
+        "caption": "Rùa xanh gần Naha, Okinawa. Ảnh minh họa cảnh quan dưới biển.",
+        "credit": {
+          "name": "kfa",
+          "url": "https://commons.wikimedia.org/wiki/File:Chelonia_mydas_near_Naha_in_Japan.jpg",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          960,
+          720
+        ]
+      },
+      {
+        "heading": "Chiếc xe có ý kiến riêng"
+      },
+      {
+        "paragraph": "Buggy có máy tính tích hợp và có thể trò chuyện. Chiếc xe lội nước có thể đáp lại nhóm bạn và tỏ ra ngạc nhiên trước những gì họ làm. Câu chuyện dành chỗ cho những lúc Buggy bối rối trước lựa chọn của Nobita. Cậu bé thường sẵn lòng giúp người khác ngay khi việc đó chẳng đem lại lợi ích rõ ràng cho mình."
+      },
+      {
+        "paragraph": "Cuộc gặp với El sau khi phát hiện một con tàu đắm mở rộng câu chuyện ra ngoài nhóm bạn. El sống ở một xứ sở dưới biển, nơi cư dân có lý do để dè chừng người trên cạn. Khi tòa lâu đài bí ẩn bắt đầu hoạt động, El và Buggy phải quyết định có nên tin nhóm khách vừa đến để cùng ngăn mối nguy dưới biển."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Doraemon · Nội dung phim và giới thiệu Buggy",
+        "url": "https://doraeiga.com/2026/"
+      },
+      {
+        "label": "Galaxy Cinema · Bản làm mới Nobita và Lâu Đài Dưới Đáy Biển",
+        "url": "https://www.galaxycine.vn/phim-hay/phim-hay-thang-052026-the-gioi-dong-vat/"
+      },
+      {
+        "label": "Galaxy Cinema · Bài viết về nhân vật Buggy",
+        "url": "https://www.galaxycine.vn/binh-luan-phim/review-doraemon-nobita-va-lau-dai-duoi-day-bien-meo-u-con-lau-moi-het-thoi/"
+      }
+    ]
+  },
+  {
+    "id": "shin-cau-be-but-chi",
+    "category": "dien-anh",
+    "title": "Shin – Cậu bé bút chì và kỳ nghỉ gặp yêu quái ở Akita",
+    "summary": "Một tờ quảng cáo hứa cho ăn Chocobi thỏa thích kéo cả nhà Nohara vào vùng núi Akita trong Kỳ Nghỉ Yêu Quái Của Tớ.",
+    "image": "shin",
+    "rail": "film",
+    "body": [
+      {
+        "paragraph": "Gia đình Nohara về Akita thăm ông bà nội và định đi xem pháo hoa. Đến sáng hôm sau, căn phòng ngủ đầy những tờ quảng cáo cho một ngôi làng tên Obake-shon. Shin lập tức để ý dòng chữ mời ăn Chocobi thỏa thích. Thế là cả nhà đổi kế hoạch. Chuyến đi bắt đầu với mấy tờ giấy chẳng rõ ai phát và một đứa trẻ mê bánh đến mức muốn tin ngay."
+      },
+      {
+        "heading": "Một chuyến về quê đi chệch đường"
+      },
+      {
+        "paragraph": "Kỳ Kỳ Quái Quái! Kỳ Nghỉ Yêu Quái Của Tớ đặt những chuyện lạ cạnh các sinh hoạt quen thuộc của gia đình Shin. Trước khi lên đường, cậu đã chơi trò giả làm yêu quái trong vườn và có một bóng dáng lặng lẽ quan sát. Chi tiết ấy lướt qua nhanh, rồi câu chuyện lại trở về với ông nội và lễ hội. Đến khi chiếc xe đi sâu vào núi, người xem mới có dịp nhớ lại cái bóng trong vườn."
+      },
+      {
+        "image": "shin-tobu-kurihashi",
+        "alt": "Tàu của hãng Tobu trang trí hình Crayon Shin-chan đỗ ở ga Kurihashi",
+        "caption": "Tàu Tobu mang hình Crayon Shin-chan tại ga Kurihashi, Nhật Bản, năm 2016.",
+        "credit": {
+          "name": "Nori Norisa",
+          "url": "https://commons.wikimedia.org/wiki/File:Tobu_Crayon_Shin-Chan_train_2016-12-18.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          1200,
+          900
+        ]
+      },
+      {
+        "paragraph": "NewGates đưa phim ra rạp Việt Nam ngày 21/8/2026. Chuyến về quê này giữ được một trò đùa rất quen của Shin. Người lớn đã lên lịch đi xem pháo hoa, vậy mà một tờ quảng cáo bánh đủ để cậu kéo cả nhà theo mình vào vùng núi. Làng yêu quái xuất hiện đúng lúc gia đình đang tìm một chỗ chơi ngày hè. Chỉ cần đổi lời mời trên tờ quảng cáo, có lẽ họ đã kịp đi xem pháo hoa như dự định."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NewGates · Nội dung và lịch phát hành tại Việt Nam",
+        "url": "https://www.newgates-corp.com/phim-shin-2026"
+      },
+      {
+        "label": "Crayon Shin-chan · Trang phim chính thức tại Nhật",
+        "url": "https://shinchan-movie.com/2026/"
+      }
+    ]
+  },
+  {
+    "id": "conan-movie-29",
+    "category": "dien-anh",
+    "title": "Conan Movie 29 lập kỷ lục mở màn của loạt phim tại Nhật Bản",
+    "summary": "Thiên Thần Sa Ngã Trên Xa Lộ thu khoảng 3,5 tỷ yên sau ba ngày đầu. Phần phim thứ 29 đưa Conan đến Yokohama, nơi nữ cảnh sát Chihaya Hagiwara đang đuổi theo một chiếc mô tô đen.",
+    "image": "conan",
+    "rail": "film",
+    "body": [
+      {
+        "paragraph": "Từ ngày 10 đến 12/4/2026, hơn 2,31 triệu lượt khán giả đến rạp Nhật Bản xem Thiên Thần Sa Ngã Trên Xa Lộ. Theo hãng thống kê phòng vé Kogyo Tsushinsha, doanh thu ba ngày đầu của phim vượt thành tích của phần 28, phim giữ kỷ lục mở màn của loạt phim từ năm trước. Tại Việt Nam, tạp chí Thế Giới Điện Ảnh ghi nhận các suất chiếu sớm thu hơn 60 tỷ đồng trước ngày công chiếu chính thức."
+      },
+      {
+        "paragraph": "Conan, Ran và nhóm bạn đang trên đường tới lễ hội mô tô ở Yokohama thì một chiếc xe đen bất ngờ phóng qua đầu ô tô của họ. Người đuổi theo là Chihaya Hagiwara, cảnh sát giao thông tỉnh Kanagawa mà Ran nhận ra từ một lần gặp trước. Chihaya suýt bắt kịp người lái. Chiếc mô tô của cô hỏng nặng, còn chiếc xe đen biến mất. Từ lần chạm mặt giữa đường, cuộc điều tra đưa Conan và Chihaya từ Yokohama đến Tokyo."
+      },
+      {
+        "image": "conan-yokohama-bay-bridge",
+        "alt": "Cầu Yokohama Bay Bridge lên đèn vào ban đêm nhìn qua mặt nước",
+        "caption": "Cầu Yokohama Bay Bridge về đêm. Thành phố cảng Yokohama là một trong những nơi diễn ra vụ án trong phim.",
+        "credit": {
+          "name": "Kazuhiko Teramoto",
+          "url": "https://commons.wikimedia.org/wiki/File:Yokohama_Bay_Bridge_at_night.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          960,
+          640
+        ]
+      },
+      {
+        "heading": "Hai chiếc xe giống nhau"
+      },
+      {
+        "paragraph": "Tại lễ hội, cảnh sát giới thiệu mẫu mô tô trắng mang tên Angel. Hình dáng của nó lại rất giống chiếc xe vừa chạy thoát. Khi xe đen tiếp tục xuất hiện ở Tokyo, đội truy đuổi đặt cho nó cái tên Lucifer. Chi tiết này buộc người xem chú ý đến chiếc xe kỹ hơn. Tại sao một phương tiện bí ẩn lại giống mẫu xe cảnh sát vừa đem ra giới thiệu trước công chúng?"
+      },
+      {
+        "paragraph": "Chihaya có lý do riêng để bận tâm đến vụ việc. Cuộc truy đuổi gợi cô nhớ đến em trai Kenji Hagiwara và Jinpei Matsuda, người bạn cùng khóa của Kenji. Hai người thuộc về quá khứ của Chihaya, còn chiếc mô tô đen vẫn đang ở ngoài kia. Đặt những hồi tưởng cạnh các cảnh rượt đuổi, bộ phim có thể kéo dài một khoảnh khắc đối với Chihaya ngay giữa những đoạn đường mà mọi người buộc phải quyết định trong vài giây."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kogyo Tsushinsha thống kê doanh thu mở màn tại Nhật Bản",
+        "url": "https://www.kogyotsushin.com/archives/topics/t8/202604/13154541.php"
+      },
+      {
+        "label": "Thế Giới Điện Ảnh ghi nhận doanh thu tại Việt Nam",
+        "url": "https://thegioidienanh.vn/conan-movie-29-vuot-100-ty-dong-tai-viet-nam-chi-sau-chua-day-mot-tuan-89178.html"
+      },
+      {
+        "label": "Detective Conan · Nội dung chính thức của phim",
+        "url": "https://www.conan-movie.jp/2026/atm/story.html"
+      },
+      {
+        "label": "Galaxy Cinema · Thiên Thần Sa Ngã Trên Xa Lộ",
+        "url": "https://www.galaxycine.vn/phim/detective-conan-fallen-angel-of-the-highway/"
+      }
+    ]
+  },
+  {
+    "id": "mackenyu-mashle",
+    "category": "van-hoa-giai-tri",
+    "topics": [
+      "sao"
+    ],
+    "title": "Mackenyu vào vai học sinh mê bánh su kem trong Mashle bản người đóng",
+    "image": "mashle",
+    "rail": "culture",
+    "short": "Mackenyu đóng chính trong Mashle bản người đóng",
+    "summary": "Mackenyu vào vai Mash Burnedead, cậu học sinh dùng sức mạnh cơ bắp để xoay xở ở trường phép thuật. Toho ấn định ngày 19/3/2027 cho phim tại Nhật Bản.",
+    "body": [
+      {
+        "paragraph": "Mái tóc cắt úp như cái bát, bộ đồng phục trường phép thuật và chiếc bánh su kem theo Mash Burnedead từ trang truyện lên màn ảnh. Trong bản người đóng của đạo diễn Yuichi Fukuda, Mackenyu đảm nhận vai cậu học sinh có những thói quen dễ nhận ra ấy."
+      },
+      {
+        "paragraph": "Trong manga của Hajime Komoto, phép thuật là chuyện thường ngày. Mash lại chẳng biết làm phép, dù có thể dùng sức lực để giải quyết những bài tập tưởng chừng chỉ dành cho phù thủy. Cậu sống yên bình với gia đình cho đến khi bí mật ấy khiến cậu gặp nguy hiểm. Vào trường phép thuật đồng nghĩa với việc phải giữ kín chuyện đó ngay trước mặt bạn cùng lớp."
+      },
+      {
+        "image": "culture-mackenyu-event",
+        "alt": "Mackenyu tại Fun Convention ở Thành phố Mexico năm 2023",
+        "caption": "Mackenyu tại Fun Convention ở Thành phố Mexico năm 2023.",
+        "credit": {
+          "name": "Ferfive",
+          "url": "https://commons.wikimedia.org/wiki/File:Mackenyu.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          615,
+          923
+        ]
+      },
+      {
+        "heading": "Một vai hài cần gương mặt nghiêm túc"
+      },
+      {
+        "paragraph": "Cái khó của vai Mash nằm ở chỗ cậu thường cư xử rất bình thản giữa những chuyện khiến cả lớp sửng sốt. Càng chăm chút vẻ trang nghiêm của ngôi trường, đạo diễn càng có đất cho những lần Mash giải một bài toán bằng cách chẳng ai dạy. Mackenyu từng đóng kiếm sĩ Zoro trong One Piece, một vai hành động cũng bước ra từ manga. Mash cần một nhịp diễn khác. Có lúc việc đứng yên, chờ mọi người kịp hiểu chuyện gì vừa xảy ra, mới là phần gây cười."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Toho · Trang chính thức của phim Mashle bản người đóng",
+        "url": "https://mashle.toho-movie.jp/"
+      },
+      {
+        "label": "VIZ · Manga Mashle: Magic and Muscles",
+        "url": "https://www.viz.com/mashle-magic-and-muscles"
+      },
+      {
+        "label": "Aniplex · Giới thiệu Mashle và nhân vật Mash",
+        "url": "https://www.aniplex.co.jp/lineup/mashle/"
+      },
+      {
+        "label": "Netflix · Dàn diễn viên One Piece",
+        "url": "https://www.netflix.com/tudum/articles/one-piece-cast-live-action-netflix"
+      }
+    ]
+  },
+  {
+    "id": "spider-verse-tre-hen",
+    "category": "van-hoa-giai-tri",
+    "title": "Vì sao Spider-Man: Beyond the Spider-Verse trễ hẹn?",
+    "image": "spider-mask",
+    "rail": "culture",
+    "short": "Vì sao Beyond the Spider-Verse trễ hẹn?",
+    "summary": "Sony từng đặt phần ba vào lịch tháng 3/2024. Sau khi lịch thu âm bị gián đoạn vì đình công, bộ phim trải qua nhiều lần đổi ngày và hiện được Sony ghi lịch tại Mỹ vào tháng 6/2027.",
+    "body": [
+      {
+        "paragraph": "Miles Morales từng chỉ phải chờ đến ngày 29/3/2024 để trở lại rạp. Mốc này xuất hiện khi Across the Spider-Verse còn mới, còn đoạn kết của phim đã đặt Miles vào một thế giới lạ và dừng lại đúng lúc câu chuyện gay cấn. Tháng 7/2023, Sony rút phần tiếp theo khỏi lịch. Bản tổng kết CinemaCon của hãng cho biết đình công đã làm gián đoạn việc thu âm do một số diễn viên lồng tiếng không thể tham gia."
+      },
+      {
+        "paragraph": "Đến CinemaCon 2025, hãng đưa bộ phim trở lại lịch rạp với mốc 4/6/2027. Ngày chiếu sau đó đổi thêm. Trang phim hiện tại của Sony Pictures Animation ghi 18/6/2027 cho lịch Mỹ."
+      },
+      {
+        "image": "culture-miles-morales-cosplay",
+        "alt": "Người hâm mộ hóa trang thành Spider-Man Miles Morales tại Comiccon Brussels",
+        "caption": "Một người hâm mộ hóa trang thành Miles Morales tại Comiccon Brussels 2023.",
+        "credit": {
+          "name": "Miguel Discart",
+          "url": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Miles_Morales_Spider-Man_at_Comiccon_Brussels_2023.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          857,
+          1080
+        ]
+      },
+      {
+        "heading": "Miles trở về từ đâu?"
+      },
+      {
+        "paragraph": "Hai đạo diễn Bob Persichetti và Justin K. Thompson tiếp tục câu chuyện khi Miles bị tổ chức của Miguel O’Hara truy đuổi và tìm đường về với gia đình. Với người xem, quãng chờ dài phần nào đến từ cách hai bộ phim nối vào nhau. Across the Spider-Verse để Miles ở giữa một cuộc đối đầu còn dang dở, nên một phần ba ra mắt sau bốn năm cũng phải giúp người xem nhớ lại cậu đã lạc đến đó bằng cách nào và vì sao việc trở về lại gấp đến thế."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sony Pictures Animation · Trang chính thức của Beyond the Spider-Verse",
+        "url": "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse"
+      },
+      {
+        "label": "Sony Pictures Benelux · Tổng kết CinemaCon và lịch công chiếu trước đây",
+        "url": "https://dev-benelux.sonypictures.com/news/cinemacon-recap"
+      }
+    ]
+  },
+  {
+    "id": "toy-story-tiep-tuc",
+    "category": "van-hoa-giai-tri",
+    "title": "Sau Toy Story 5, Pixar còn gì để kể về những món đồ chơi?",
+    "image": "toy-story",
+    "rail": "culture",
+    "short": "Toy Story còn chuyện gì sau phần 5?",
+    "summary": "Chiếc máy tính bảng Lilypad khiến Woody, Buzz và Jessie phải tìm lại chỗ đứng trong phòng của Bonnie. Phần 5 tiếp tục đặt câu hỏi Pixar đã theo đuổi từ năm 1995.",
+    "body": [
+      {
+        "paragraph": "Năm 1995, Woody thấy mình sắp mất chỗ trong phòng Andy khi cậu bé có một món đồ chơi mới tên Buzz Lightyear. Ba thập kỷ sau, đối thủ của cả nhóm là một chiếc máy tính bảng hình ếch. Lilypad có thể giúp Bonnie trò chuyện với các bạn ở lớp múa. Đó là một việc mà Woody hay Jessie, dù hiểu cô bé đến đâu, cũng khó làm được."
+      },
+      {
+        "paragraph": "Sự thay đổi ấy giúp Toy Story 5 có một lý do cụ thể để quay về phòng trẻ con. Bonnie đã tám tuổi và đang tìm cách hòa nhập với bạn bè. Khi chiếc máy đưa cô vào một cuộc trò chuyện mà các món đồ chơi đứng ngoài, Jessie phải nghĩ xem cô có thể giúp Bonnie theo cách nào. Phần 5 do Andrew Stanton và Kenna Harris đạo diễn, ra rạp Mỹ ngày 19/6/2026."
+      },
+      {
+        "image": "culture-pixar-studio",
+        "alt": "Cổng vào trụ sở Pixar Animation Studios ở Emeryville, California",
+        "caption": "Cổng Pixar Animation Studios tại Emeryville, California, trong ảnh chụp năm 2007.",
+        "credit": {
+          "name": "P.gobin",
+          "url": "https://commons.wikimedia.org/wiki/File:Pixar_animation_studios1.png",
+          "license": "Phạm vi công cộng",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pixar_animation_studios1.png#Licensing",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          819,
+          587
+        ]
+      },
+      {
+        "heading": "Mỗi đứa trẻ chơi một cách khác"
+      },
+      {
+        "paragraph": "Toy Story 3 từng đặt cả nhóm trước ngày Andy đi học đại học. Toy Story 4 mở rộng thế giới của Woody khi cậu gặp lại Bo Peep và đồng hành cùng Forky, một món đồ chơi được Bonnie tự làm. Pixar cứ có dịp trở lại khi một đứa trẻ thay đổi cách chơi và những nhân vật cũ phải thích nghi. Ở phần năm, Bonnie bắt đầu dùng Lilypad để giữ liên lạc với bạn bè. Câu chuyện đã đi từ lúc Andy đặt một món đồ chơi mới cạnh Woody đến lúc bạn bè ngoài đời bước vào căn phòng qua màn hình."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pixar · Toy Story 5",
+        "url": "https://www.pixar.com/toy-story-5"
+      },
+      {
+        "label": "The Walt Disney Company · Lịch chiếu Toy Story 5 tại Mỹ",
+        "url": "https://thewaltdisneycompany.com/news/disney-movies-theaters-summer-2026/"
+      },
+      {
+        "label": "The Walt Disney Company · 30 năm Toy Story",
+        "url": "https://thewaltdisneycompany.com/news/toy-story-30th-anniversary/"
+      },
+      {
+        "label": "Pixar · Toy Story 3",
+        "url": "https://www.pixar.com/toy-story-3"
+      },
+      {
+        "label": "Pixar · Toy Story 4",
+        "url": "https://www.pixar.com/toy-story-4"
+      }
+    ]
+  },
+  {
+    "id": "oscar-2027-hoat-hinh",
+    "category": "van-hoa-giai-tri",
+    "topics": [
+      "oscar"
+    ],
+    "title": "Oscar 2027 có 38 phim hoạt hình đủ điều kiện tranh giải",
+    "image": "oscar",
+    "rail": "culture",
+    "deck": "Từ câu chuyện mất mát của Studio Ghibli đến các thợ săn quỷ hát K-pop, hạng mục hoạt hình đã đón nhiều kiểu phim rất khác nhau.",
+    "summary": "Viện Hàn lâm công bố 38 tác phẩm đủ điều kiện xét giải Phim hoạt hình dài tại Oscar lần thứ 99, con số cao nhất của hạng mục. Năm đề cử sẽ được công bố ngày 21/1/2027.",
+    "body": [
+      {
+        "paragraph": "Ở Oscar 2024, giải Phim hoạt hình dài thuộc về The Boy and the Heron của Hayao Miyazaki. Cậu bé trong phim đi tìm mẹ kế giữa một thế giới kỳ ảo, khi vết thương vì mất mẹ ruột vẫn còn mới. Hai kỳ trao giải sau, Viện Hàn lâm vinh danh KPop Demon Hunters, bộ phim biến các màn trình diễn của một nhóm nhạc nữ thành những cuộc chạm trán với quỷ. Cùng một hạng mục, khán giả có thể gặp một bộ phim về tang chế và một vở nhạc kịch có các trận đánh ở Seoul."
+      },
+      {
+        "image": "dolby-theatre-hollywood",
+        "alt": "Lối vào Dolby Theatre nhìn từ đại lộ Hollywood",
+        "caption": "Dolby Theatre ở Hollywood, nơi dự kiến tổ chức lễ Oscar lần thứ 99 vào ngày 14/3/2027.",
+        "credit": {
+          "name": "Adam Fagen",
+          "url": "https://commons.wikimedia.org/wiki/File:Dolby_Theatre.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          1200,
+          795
+        ]
+      },
+      {
+        "heading": "Từ 38 phim đến năm đề cử"
+      },
+      {
+        "paragraph": "Danh sách tháng 11 là bước xét điều kiện. Theo Viện Hàn lâm, một số phim trong danh sách vẫn phải hoàn tất đợt chiếu đủ chuẩn trước khi đi tiếp. Thành viên nhánh hoạt hình được bỏ phiếu chọn đề cử. Thành viên các nhánh khác có thể đăng ký nếu đáp ứng yêu cầu về số phim đã xem. Mỗi phim hoạt hình cũng có thể được xét ở hạng mục khác, kể cả Phim hay nhất, nếu đáp ứng quy định."
+      },
+      {
+        "paragraph": "Viện Hàn lâm sẽ công bố năm đề cử ngày 21/1/2027. Các phim vào vòng này sẽ chờ đến lễ trao giải ở Dolby Theatre ngày 14/3."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Viện Hàn lâm công bố phim đủ điều kiện dự Oscar 99",
+        "url": "https://press.oscars.org/news/animated-documentary-and-international-feature-films-eligible-99th-oscarsr-announced"
+      },
+      {
+        "label": "Lịch Oscar lần thứ 99",
+        "url": "https://press.oscars.org/news/academy-and-abc-announce-show-dates-99th-and-100th-oscarsr"
+      },
+      {
+        "label": "Kết quả Oscar 2024",
+        "url": "https://www.oscars.org/oscars/ceremonies/2024"
+      },
+      {
+        "label": "Kết quả Oscar 2026",
+        "url": "https://www.oscars.org/oscars/ceremonies/2026"
+      },
+      {
+        "label": "GKIDS giới thiệu ‘The Boy and the Heron’",
+        "url": "https://gkids.com/films/the-boy-and-the-heron/"
+      },
+      {
+        "label": "Netflix giới thiệu ‘KPop Demon Hunters’",
+        "url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-release-date-cast-news"
+      }
+    ]
+  },
+  {
+    "id": "tangled-live-action",
+    "category": "van-hoa-giai-tri",
+    "title": "Bản live-action ‘Tangled’ hẹn ra rạp ngày 31/3/2028",
+    "image": "tangled",
+    "rail": "culture",
+    "summary": "Disney công bố lịch chiếu ‘Tangled’ tại D23. Teagan Croft vào vai Rapunzel, Milo Manheim đóng Flynn Rider và Kathryn Hahn đảm nhận vai mẹ Gothel.",
+    "body": [
+      {
+        "paragraph": "Kathryn Hahn bước lên sân khấu D23 để giới thiệu vai mẹ Gothel. Rapunzel và Flynn Rider thì xuất hiện qua một đoạn ghi hình gửi về từ Tây Ban Nha, nơi Teagan Croft và Milo Manheim đang quay phim. Tại sự kiện, Disney cho biết Tangled sẽ ra rạp ngày 31/3/2028. Michael Gracey, đạo diễn The Greatest Showman, phụ trách bản chuyển thể."
+      },
+      {
+        "image": "milo-manheim-meg-donnelly-2025",
+        "alt": "Milo Manheim và Meg Donnelly trong một cuộc phỏng vấn năm 2025",
+        "caption": "Milo Manheim bên Meg Donnelly trong cuộc phỏng vấn về ‘Zombies 4’ năm 2025. Disney chọn Manheim vào vai Flynn Rider trong ‘Tangled’.",
+        "credit": {
+          "name": "EURweb",
+          "url": "https://commons.wikimedia.org/wiki/File:Milo_Manheim_and_Meg_Donnelly_in_2025_02.png",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          993,
+          634
+        ]
+      },
+      {
+        "heading": "Một vai mới trong câu chuyện về Rapunzel"
+      },
+      {
+        "paragraph": "Phim hoạt hình năm 2010 mở đầu cuộc gặp giữa hai nhân vật khi Flynn chạy trốn và trèo vào tòa tháp của Rapunzel. Trong bản hoạt hình, Rapunzel có thể thả mái tóc dài hơn 20 mét xuống cửa sổ để đưa người lên tháp. Cô cũng dùng tóc như dây đu mỗi khi cần thoát khỏi một chỗ hẹp. Khi chuyển sang người đóng, cách Rapunzel dùng mái tóc để rời tháp là một chi tiết đòi hỏi diễn xuất và kỹ xảo ăn khớp với nhau."
+      },
+      {
+        "paragraph": "Khán giả từng xem bản hoạt hình còn có thể nhớ cảnh thả đèn lồng trên mặt nước. I See the Light, ca khúc trong cảnh này, từng được đề cử Oscar năm 2011. Trong dàn vai của phiên bản mới, Disney giới thiệu Hawthorne là một nhân vật mới do Diego Luna thủ vai. Caitríona Balfe và Elliot Cowan đóng nữ hoàng Arianna và vua Frederic."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thông báo về ‘Tangled’ tại D23",
+        "url": "https://d23.com/cant-miss-sneak-peeks-and-incredible-exclusives-from-the-disney-entertainment-showcase-at-d23-the-ultimate-disney-fan-event/"
+      },
+      {
+        "label": "Hồ sơ phim hoạt hình ‘Tangled’ của Disney",
+        "url": "https://movies.disney.com/tangled"
+      },
+      {
+        "label": "Đề cử ca khúc gốc tại Oscar 2011",
+        "url": "https://www.oscars.org/oscars/ceremonies/2011/T"
+      }
+    ]
+  },
+  {
+    "id": "disney-va-ky-uc",
+    "category": "van-hoa-giai-tri",
+    "title": "Từ Lilo & Stitch đến Tangled, Disney trở lại với các nhân vật cũ",
+    "image": "castle",
+    "rail": "picks",
+    "summary": "Bản người đóng ‘Lilo & Stitch’ vượt một tỷ USD toàn cầu. Disney tiếp tục đưa ‘Moana’, rồi ‘Tangled’, trở lại rạp. Sức hút của các nhân vật cũ đặt ra một câu hỏi cho mỗi bản dựng lại. Khán giả sẽ nhớ gì về bộ phim mới?",
+    "body": [
+      {
+        "paragraph": "Trong bản hoạt hình năm 2002, chỉ cần một cái vểnh tai là nét mặt của Stitch đã đổi. Đến bản người đóng năm 2025, Eric Guaglione lại phải đặt nhân vật ấy cạnh diễn viên thật và làm cho hai bên có vẻ đang ở cùng một căn phòng. Guaglione từng giám sát hoạt hình ở phim cũ. Alex Kupershmidt, người phụ trách hoạt họa Stitch ở bản gốc, cũng tham gia bản mới. Việc mời họ trở lại cho thấy Disney coi trọng cả những cử động nhỏ đã làm nên nhân vật."
+      },
+      {
+        "image": "cinderella-castle-magic-kingdom",
+        "alt": "Lâu đài Cinderella với các tháp mái xanh tại công viên Magic Kingdom",
+        "caption": "Lâu đài Cinderella ở Magic Kingdom, Walt Disney World, Florida.",
+        "credit": {
+          "name": "Jedi94",
+          "url": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle_at_Magic_Kingdom.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          1200,
+          896
+        ]
+      },
+      {
+        "heading": "Một tấm vé cho nhân vật đã quen"
+      },
+      {
+        "paragraph": "Disney công bố Lilo & Stitch vượt một tỷ USD doanh thu phòng vé toàn cầu. Moana trở lại sau mười năm với Catherine Laga‘aia trong vai chính. Bản người đóng Tangled, dự kiến chiếu năm 2028, cách bản hoạt hình gần hai thập kỷ."
+      },
+      {
+        "paragraph": "Cảnh thả đèn trong Tangled chẳng hạn, có thể làm khán giả nhớ ngay đến ca khúc I See the Light. Nếu bản người đóng giữ cảnh ấy, hai diễn viên sẽ phải tìm cách thể hiện cảm giác của Rapunzel khi lần đầu nhìn thấy những chiếc đèn ở gần mình đến thế. Cùng một bài hát trên màn ảnh, biểu cảm và khoảng lặng của diễn viên có thể cho đoạn phim một nhịp riêng."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Disney nói về quá trình thực hiện bản người đóng ‘Lilo & Stitch’",
+        "url": "https://thewaltdisneycompany.com/news/lilo-stitch-live-action-movie/"
+      },
+      {
+        "label": "Disney công bố doanh thu ‘Lilo & Stitch’ vượt một tỷ USD",
+        "url": "https://thewaltdisneycompany.com/news/lilo-stitch-1-billion-box-office/"
+      },
+      {
+        "label": "Disney giới thiệu bản người đóng ‘Moana’",
+        "url": "https://thewaltdisneycompany.com/news/moana-dwayne-johnson-catherine-lagaaia/"
+      },
+      {
+        "label": "D23 công bố lịch chiếu bản người đóng ‘Tangled’",
+        "url": "https://d23.com/cant-miss-sneak-peeks-and-incredible-exclusives-from-the-disney-entertainment-showcase-at-d23-the-ultimate-disney-fan-event/"
+      }
+    ]
+  },
+  {
+    "id": "phao-hoa-luc-binh-minh",
+    "category": "dien-anh",
+    "title": "Đường tới Liên hoan phim Berlin của Pháo hoa lúc bình minh",
+    "image": "dawn",
+    "rail": "picks",
+    "summary": "Yoshitoshi Shinomiya theo đuổi ‘Pháo hoa lúc bình minh’ từ năm 2016. Sau lần giới thiệu dự án đang thực hiện tại Cannes năm 2024, phim dài đầu tay của ông có buổi chiếu ra mắt thế giới tại Berlinale 2026.",
+    "body": [
+      {
+        "paragraph": "Qua một khoảng trống giữa những hàng cây, con của Yoshitoshi Shinomiya tưởng nhìn thấy biển. Thứ phản chiếu ánh sáng thực ra là một dãy tấm pin mặt trời. Trong lời chia sẻ với Asmik Ace, đạo diễn nhớ lại khoảnh khắc ấy như lúc ông tìm được hướng cho bộ phim về một làng quê đang đổi khác. Shinomiya bắt đầu phát triển dự án vào năm 2016. Tám năm sau, ông mang phim đang thực hiện đến chương trình giới thiệu hoạt hình tại chợ phim Cannes."
+      },
+      {
+        "heading": "Ngày cuối của xưởng pháo hoa Obinata"
+      },
+      {
+        "paragraph": "Một con đường mới sẽ đi qua xưởng Obinata, đúng nơi Keitaro vẫn tự làm pháo hoa sau khi cha mất tích. Trước ngày xưởng bị giải tỏa, cậu muốn tìm ra bí mật của Shuhari, loại pháo mà cha từng hình dung để tái hiện cả vũ trụ trên bầu trời. Hạn chót buộc Keitaro phải quyết định sẽ làm gì với nghề của gia đình khi chỗ làm pháo sắp biến mất."
+      },
+      {
+        "image": "nagaoka-festival-fireworks",
+        "alt": "Các chùm pháo hoa xòe trên bầu trời đêm tại lễ hội Nagaoka, Nhật Bản",
+        "caption": "Pháo hoa tại lễ hội Nagaoka, Nhật Bản. Ảnh minh họa cho nghề làm pháo được nhắc đến trong phim.",
+        "credit": {
+          "name": "Kropsoq",
+          "url": "https://commons.wikimedia.org/wiki/File:2007_Nagaoka_Festival_004_Edit.jpg",
+          "license": "CC BY-SA 2.1 JP",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          1200,
+          957
+        ]
+      },
+      {
+        "paragraph": "Shinomiya từng thực hiện cảnh hồi tưởng trong Your Name. Với Pháo hoa lúc bình minh, ông tự viết kịch bản và lần đầu đạo diễn một phim dài. Tác phẩm do các ê-kíp Nhật Bản và Pháp hợp tác sản xuất, dùng hoạt hình 2D. Tháng 2/2026, phim có buổi ra mắt thế giới trong chương trình tranh giải chính thức của Liên hoan phim Berlin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Asmik Ace đăng lời chia sẻ của Yoshitoshi Shinomiya",
+        "url": "https://www.asmik-ace.co.jp/news/contents/17592/"
+      },
+      {
+        "label": "Hồ sơ dự án tại chợ phim Cannes",
+        "url": "https://www.marchedufilm.com/projects/a-new-dawn/"
+      },
+      {
+        "label": "Hồ sơ phim tại Berlinale",
+        "url": "https://www.berlinale.de/en/2026/programme/202602554.html"
+      },
+      {
+        "label": "Hồ sơ sản xuất của Miyu Productions",
+        "url": "https://www.miyu.fr/production/en/a-new-dawn/"
+      }
+    ]
+  },
+  {
+    "id": "quy-an-tang-ho-tinh",
+    "category": "dien-anh",
+    "title": "‘Quỷ ăn tạng 4: Hổ Tinh’ mang cuộc thi vẽ poster đến rạp Việt",
+    "image": "ho-tinh",
+    "rail": "picks",
+    "summary": "Nhân viên rạp tự vẽ poster, khán giả có suất chiếu giao lưu với Wean, còn bản lồng tiếng Việt đưa thêm giọng địa phương vào phần tiền truyện kinh dị Thái Lan.",
+    "body": [
+      {
+        "paragraph": "Trong đợt quảng bá Quỷ ăn tạng 4: Hổ Tinh ở Việt Nam, người làm poster có cả nhân viên rạp chiếu. Theo ghi nhận của tạp chí Thế Giới Điện Ảnh, các bài dự thi được treo ở rạp và xuất hiện trên nền tảng số. Khán giả cũng có một suất chiếu đặc biệt cùng rapper Wean. Chú 3 Duy, người lồng tiếng cho Thewin, tham gia chuyến giao lưu tại rạp với Mai Trí Thức và Chí Khang."
+      },
+      {
+        "paragraph": "Ở bản lồng tiếng, lời thoại có thêm tiếng địa phương và một số cách nói quen trên mạng. Với một phim xen kẽ kinh dị và hài, những câu đùa dễ đi vào tai người xem Việt hơn khi diễn viên dùng cách nói họ thường nghe ngoài đời. Tạp chí ghi nhận phim có bản phụ đề và bản lồng tiếng. Theo lịch của Galaxy Cinema, phim có suất chiếu sớm ngày 14 và 15/10 trước khi khởi chiếu ngày 16/10/2026."
+      },
+      {
+        "heading": "Yak và Paphan gặp nhau trong rừng"
+      },
+      {
+        "paragraph": "Phần tiền truyện quay về thời Yak, do Nadech Kugimiya thủ vai, còn trong quân ngũ. Một nhiệm vụ tìm người mất tích dẫn anh và Trung sĩ Paphan vào vùng Khao Khwang. Thứ họ gặp có thể đổi hình dạng để đánh lừa người đi rừng. Năng lực ấy khiến việc nhận ra ai đang đứng trước mặt mình trở thành mối lo ngay cả khi cả nhóm tìm được dấu vết của người cần cứu."
+      },
+      {
+        "image": "indochinese-tiger-thailand",
+        "alt": "Hổ Đông Dương đi qua trảng cỏ ở miền tây Thái Lan",
+        "caption": "Một con hổ Đông Dương tại Khu bảo tồn Huai Kha Khaeng, Thái Lan. Ảnh minh họa.",
+        "credit": {
+          "name": "Pailoolom",
+          "url": "https://commons.wikimedia.org/wiki/File:Indochinese_tiger_in_Huai_Kha_Khaeng_Wildlife_Sanctuary.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "edits": "Chuyển WebP và tối ưu kích thước"
+        },
+        "size": [
+          960,
+          640
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Galaxy Cinema giới thiệu phim và lịch khởi chiếu",
+        "url": "https://www.galaxycine.vn/phim/death-whisperer-saming-the-werebeast/"
+      },
+      {
+        "label": "Thế Giới Điện Ảnh ghi nhận các hoạt động quảng bá tại Việt Nam",
+        "url": "https://thegioidienanh.vn/quy-an-tang-4-ho-tinh-gay-sot-mang-xa-hoi-voi-loat-hoat-dong-quang-ba-doc-la-chua-tung-co-90289.html"
+      }
+    ]
+  },
+  {
+    "id": "hexed-phim-hoat-hinh-moi",
+    "category": "dien-anh",
+    "title": "‘Hexed’ đưa hai mẹ con vào xứ sở phù thủy của Disney",
+    "image": "hexed-world",
+    "rail": "related",
+    "summary": "Trong phim hoạt hình gốc của Walt Disney Animation Studios, Billie và mẹ phải cùng đi qua xứ phù thủy Hexe để tìm lời giải cho bí mật gia đình. Hailee Steinfeld và Rashida Jones lần lượt lồng tiếng cho hai mẹ con.",
+    "body": [
+      {
+        "paragraph": "Billie Doe mười sáu tuổi đã quen với việc mẹ đặt ra những quy tắc mà cô chẳng hiểu lý do. Khi phép thuật đưa Billie từ vùng ngoại ô đến Hexe, Alice cũng theo con sang đó. Disney tiết lộ người mẹ đã kìm giữ năng lực của Billie từ lúc cô còn nhỏ. Việc phát hiện ra phép thuật, vì thế, buộc Billie nhìn lại những năm tháng cô từng nghĩ mẹ chỉ muốn quản mình."
+      },
+      {
+        "image": "hexed-dark",
+        "alt": "Billie nhìn người mẹ đang đặt tay lên vai cô trong một khung cảnh ánh sáng xanh",
+        "caption": "Billie và Alice trong ‘Hexed’. Hailee Steinfeld lồng tiếng Billie, còn Rashida Jones lồng tiếng Alice.",
+        "size": [
+          1400,
+          788
+        ]
+      },
+      {
+        "heading": "Bạn đồng hành ba mắt ở Hexe"
+      },
+      {
+        "paragraph": "Hai mẹ con phải nhờ đến Beef Roger Crummchuk, một con mèo có ba mắt và thích ở một mình. Walton Goggins lồng tiếng cho nhân vật này. Còn nữ hoàng Celeste, do Jodie Foster lồng tiếng, muốn giữ quyền lực ở Hexe. Chuyến đi đặt Billie và Alice vào cảnh phải dựa vào nhau đúng lúc họ có nhiều lý do để giận nhau nhất."
+      },
+      {
+        "paragraph": "Khi nói về quá trình viết phim, Jared Bush kể có những lúc câu chuyện đã hợp lý trên giấy mà ê-kíp vẫn sửa vì cảnh phim chưa tạo được cảm xúc. Ông viết kịch bản cùng Dana Ledoux Miller. Fawn Veerasunthorn và Jason Hand đạo diễn, Josie Trinidad đồng đạo diễn, còn Kris Bowers viết nhạc. Disney công bố phim khởi chiếu tại Mỹ ngày 25/11/2026."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Trang phim ‘Hexed’ của Disney",
+        "url": "https://movies.disney.com/Hexed"
+      },
+      {
+        "label": "Ê-kíp nói về mối quan hệ giữa Billie và Alice",
+        "url": "https://thewaltdisneycompany.com/news/disneys-hexed-billie-alice/"
+      }
+    ]
+  },
+  {
+    "id": "disney-gap-kho-voi-hexed",
+    "category": "dien-anh",
+    "title": "Tạo hình hai mẹ con trong Hexed gây bàn luận trước giờ chiếu",
+    "image": "hexed-moon",
+    "rail": "related",
+    "deck": "",
+    "summary": "Trailer Hexed đưa Alice và cô con gái tuổi teen Billie tới xứ phù thủy. Những hình ảnh đầu tiên khiến một số khán giả đặt câu hỏi về cách Disney tạo hình hai nhân vật.",
+    "body": [
+      {
+        "paragraph": "Alice xuất hiện cạnh Billie trong trailer Hexed với gương mặt trẻ đến mức một số người xem thấy khó đoán quan hệ giữa hai nhân vật. Trong bài viết trước ngày phim ra rạp, Thế Giới Điện Ảnh ghi nhận những ý kiến cho rằng họ trông gần tuổi nhau. Trailer cũng đưa cả hai qua một cổng phép thuật đến Hexe. Hình ảnh xứ phù thủy gợi một số khán giả nhớ đến loạt phim The Owl House."
+      },
+      {
+        "image": "hexed-witches",
+        "alt": "Ba phù thủy đội mũ nhọn, mặc áo choàng sẫm màu trong một khu rừng",
+        "caption": "Tạo hình các phù thủy ở Hexe trong hình ảnh của ‘Hexed’.",
+        "size": [
+          1600,
+          900
+        ]
+      },
+      {
+        "heading": "Hai thế hệ trong cùng một khung hình"
+      },
+      {
+        "paragraph": "Billie đã sống nhiều năm với những quy tắc mẹ đặt ra. Khi sang Hexe, cô biết Alice từng tìm cách kìm lại năng lực của mình. Hai mẹ con có nét mặt gần nhau, trong khi cách họ phản ứng trước chuyện ấy rất khác. Billie nôn nóng muốn biết vì sao mẹ giấu mình. Alice phải giải thích một quyết định bà từng tin là để bảo vệ con."
+      },
+      {
+        "paragraph": "Disney giao hai vai cho Hailee Steinfeld và Rashida Jones. Trong những đoạn hãng công bố, sự khác biệt giữa họ hiện rõ nhất khi Billie chất vấn và Alice lựa lời đáp. Đó cũng là lúc tạo hình hai nhân vật có thêm ngữ cảnh. Vẻ giống nhau gợi họ là người một nhà, còn thái độ trong cuộc đối thoại cho thấy họ đã nhìn cùng một chuyện theo hai cách suốt nhiều năm."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thế Giới Điện Ảnh ghi nhận phản ứng trước ngày chiếu",
+        "url": "https://thegioidienanh.vn/disney-gap-kho-voi-hexed-truoc-gio-ra-mat-90375.html"
+      },
+      {
+        "label": "Poster, trailer và danh sách diễn viên ‘Hexed’",
+        "url": "https://movies.disney.com/Hexed"
+      },
+      {
+        "label": "Disney công bố dàn lồng tiếng ‘Hexed’ tại D23",
+        "url": "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/"
+      },
+      {
+        "label": "Disney giới thiệu mối quan hệ giữa Billie và Alice",
+        "url": "https://thewaltdisneycompany.com/news/disneys-hexed-billie-alice/"
+      }
+    ]
+  }
 ]

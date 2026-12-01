@@ -50,9 +50,11 @@ const intrinsicSizes = {
   promo: [736, 736],
 };
 const ids = new Set();
+const isText = value => typeof value === 'string' && value.trim().length > 0;
+const isWebLink = value => typeof value === 'string' && URL.canParse(value) && ['https:', 'http:'].includes(new URL(value).protocol);
 
 for (const post of posts) {
-  const { id, title, image, thumbnail, category, topics = [], body = [], tags = [] } = post;
+  const { id, title, image, thumbnail, category, topics = [], body = [], tags = [], sources = [] } = post;
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || ids.has(id) || !title?.trim() ||
       !Object.hasOwn(sections, category) || topics.some(topic => !Object.hasOwn(categories, topic)) ||
       !assets.has(image + '.webp') || (thumbnail && !assets.has(thumbnail + '.webp')) ||
@@ -60,9 +62,16 @@ for (const post of posts) {
     throw new Error('Kiểm tra ID, tiêu đề, chuyên mục và ảnh của bài ' + id);
   }
   if (!Array.isArray(body) || body.some(block => {
-    if (block.image) return !assets.has(block.image + '.webp') || !block.alt?.trim();
-    return !block.paragraph?.trim() && !block.heading?.trim();
+    if (!block?.image) return !isText(block?.paragraph) && !isText(block?.heading);
+    const { credit, size } = block;
+    return !assets.has(block.image + '.webp') || !isText(block.alt) ||
+      (size !== undefined && (!Array.isArray(size) || size.length !== 2 || size.some(side => !Number.isInteger(side) || side < 1))) ||
+      (credit && (!isText(credit.name) || (credit.url && !isWebLink(credit.url)) ||
+        (credit.licenseUrl && (!isWebLink(credit.licenseUrl) || !isText(credit.license)))));
   })) throw new Error('Kiểm tra văn bản hoặc ảnh trong thân bài ' + id);
+  if (!Array.isArray(sources) || sources.some(source => !isText(source?.label) || !isWebLink(source?.url))) {
+    throw new Error('Kiểm tra nguồn tham khảo của bài ' + id);
+  }
   ids.add(id);
 }
 
@@ -70,11 +79,11 @@ function icon(name) {
   return '<svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + actions[name] + '</svg>';
 }
 
-function photo(name, root, { eager = false, alt = '', sizes } = {}) {
+function photo(name, root, { eager = false, alt = '', sizes, size = intrinsicSizes[name] || [] } = {}) {
   const responsive = sizes && assets.has(name + '-800.webp')
     ? ' srcset="' + asset(name + '-800', root) + ' 800w, ' + asset(name, root) + (name === 'hexed' ? ' 1800w' : name === 'forgotten' ? ' 900w' : ' 1200w') + '" sizes="' + sizes + '"'
     : '';
-  const [width, height] = intrinsicSizes[name] || [];
+  const [width, height] = size;
   const dimensions = width ? ' width="' + width + '" height="' + height + '"' : '';
   return '<img src="' + asset(name, root) + '"' + responsive + dimensions + ' alt="' + esc(alt) + '" decoding="async"' +
     (eager ? ' fetchpriority="high"' : ' loading="lazy"') + '>';
@@ -268,18 +277,35 @@ function breadcrumb(post, root) {
     <span aria-current="page">${esc(headingFor(post))}</span>
   </nav>`;
 }
-function figure(name, root, alt, caption = '') {
-  return '<figure>' + photo(name,root,{alt}) + (caption ? '<figcaption>' + esc(caption) + '</figcaption>' : '') + '</figure>';
+function figure(name, root, alt, caption = '', {size, credit} = {}) {
+  const creditName = credit?.url
+    ? '<a href="' + esc(credit.url) + '">' + esc(credit.name) + '</a>'
+    : esc(credit?.name || '');
+  const license = credit?.licenseUrl
+    ? '<a href="' + esc(credit.licenseUrl) + '">' + esc(credit.license) + '</a>'
+    : esc(credit?.license || '');
+  const attribution = credit ? '<span class="image-credit">' + creditName +
+    (license ? ' · ' + license : '') + (credit.edits ? ' · ' + esc(credit.edits) : '') + '</span>' : '';
+  const layout = size?.[1] > size?.[0] ? ' class="figure--portrait"' : '';
+  return '<figure' + layout + '>' + photo(name,root,{alt,size}) +
+    (caption || credit ? '<figcaption>' + esc(caption) + attribution + '</figcaption>' : '') + '</figure>';
 }
 
 function articleBody(post, root) {
   const lead = post.summary ? '<p class="intro">' + esc(post.summary) + '</p>' : '';
   const content = (post.body || []).map(block => {
-    if (block.image) return figure(block.image, root, block.alt, block.caption);
+    if (block.image) return figure(block.image, root, block.alt, block.caption, block);
     if (block.heading) return '<h2>' + esc(block.heading) + '</h2>';
     return '<p>' + esc(block.paragraph) + '</p>';
   }).join('');
   return lead + content || '<p class="small">Nội dung bài viết đang được cập nhật.</p>';
+}
+
+function sourcesFor(post) {
+  if (!post.sources?.length) return '';
+  const links = post.sources.map(({label, url}) =>
+    '<li><a href="' + esc(url) + '">' + esc(label) + '</a></li>').join('');
+  return '<section class="article-sources"><h2>Nguồn tham khảo</h2><ul>' + links + '</ul></section>';
 }
 
 function tagsFor(post, root) {
@@ -358,7 +384,7 @@ function articlePage(post) {
       <article>
         ${banner(post,root)}
         <div class="reading-grid">
-          <div class="article-body">${isReview ? reviewBody : articleBody(post, root) + tagsFor(post, root)}</div>
+          <div class="article-body">${isReview ? reviewBody : articleBody(post, root) + tagsFor(post, root) + sourcesFor(post)}</div>
           ${sidebar}
         </div>
       </article>

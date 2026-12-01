@@ -296,8 +296,15 @@ button { cursor: pointer; }
 .article-body > h2 { color: var(--accent); font-size: clamp(1.18rem, 1.53vw, 1.65rem); line-height: 1.35; font-weight: 800; font-style: italic; margin-block: 23px 8px; }
 .article-body .intro { font-weight: 800; }
 .article-body figure { margin: 19px 0 17px; }
+.article-body .figure--portrait { max-width: 420px; margin-inline: auto; }
 .article-body figure img { width: 100%; height: auto; }
 figcaption { color: var(--muted); background: var(--pale); font-size: .76rem; font-style: italic; padding: 5px 8px; text-align: center; }
+.image-credit { display: block; font-style: normal; }
+.article-sources { margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+.article-sources h2 { color: var(--accent); font-size: .95rem; }
+.article-sources ul { margin: 6px 0 0; padding-inline-start: 22px; }
+.article-sources li + li { margin-top: 5px; }
+.article-sources a, .image-credit a { text-decoration: underline; text-underline-offset: .18em; overflow-wrap: anywhere; }
 .review-triptych { display: grid; grid-template-columns: minmax(0,.66fr) minmax(0,1.5fr) minmax(0,1fr); align-items: start; gap: 15px; margin-top: 18px; }
 .review-triptych figure { margin: 0; }
 .review-triptych figure img { width: 100%; aspect-ratio: 1.21; object-fit: cover; }
