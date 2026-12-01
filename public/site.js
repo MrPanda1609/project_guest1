@@ -43,12 +43,17 @@ for (const carousel of document.querySelectorAll('[data-carousel]')) {
   const controls = carousel.querySelector('.carousel-controls');
   const dots = carousel.querySelector('.carousel-dots');
   let selected = 0;
+  let gesture;
+  let suppressTap = false;
 
-  function show(index) {
-    selected = (index + slides.length) % slides.length;
+  function show(index, direction = Math.sign(index - selected)) {
+    const next = (index + slides.length) % slides.length;
+    if (next === selected) return;
+    selected = next;
     slides.forEach((slide, position) => {
       slide.hidden = position !== selected;
       slide.classList.toggle('is-entering', position === selected);
+      if (position === selected) slide.dataset.direction = direction > 0 ? 'next' : 'previous';
     });
     dots?.querySelectorAll('button').forEach((button, position) => {
       if (position === selected) button.setAttribute('aria-current', 'true');
@@ -59,6 +64,50 @@ for (const carousel of document.querySelectorAll('[data-carousel]')) {
   controls.hidden = false;
   controls.querySelector('[data-previous]').addEventListener('click', () => show(selected - 1));
   controls.querySelector('[data-next]').addEventListener('click', () => show(selected + 1));
+
+  carousel.addEventListener('pointerdown', event => {
+    if (!event.isPrimary) return;
+    suppressTap = false;
+    if (event.pointerType === 'touch' && slides[selected].contains(event.target)) {
+      gesture = { id: event.pointerId, x: event.clientX, y: event.clientY, slide: slides[selected] };
+    }
+  });
+  carousel.addEventListener('pointermove', event => {
+    if (gesture?.id !== event.pointerId) return;
+    const dx = event.clientX - gesture.x;
+    const dy = event.clientY - gesture.y;
+    if (!suppressTap) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < 8) return;
+      if (Math.abs(dy) >= Math.abs(dx)) {
+        gesture = undefined;
+        return;
+      }
+      suppressTap = true;
+      gesture.slide.classList.remove('is-entering');
+      gesture.slide.classList.add('is-dragging');
+    }
+    gesture.slide.style.setProperty('--drag-x', Math.max(-64, Math.min(64, dx * .55)) + 'px');
+  });
+  function endGesture(event) {
+    if (gesture?.id !== event.pointerId) return;
+    const { slide, x } = gesture;
+    gesture = undefined;
+    slide.classList.remove('is-dragging');
+    slide.style.removeProperty('--drag-x');
+    const dx = event.clientX - x;
+    if (event.type === 'pointerup' && suppressTap && Math.abs(dx) >= 44) {
+      show(selected + (dx < 0 ? 1 : -1));
+    }
+  }
+  carousel.addEventListener('pointerup', endGesture);
+  carousel.addEventListener('pointercancel', endGesture);
+  carousel.addEventListener('click', event => {
+    if (suppressTap && event.detail && event.target.closest('[data-slide]')) {
+      event.preventDefault();
+      suppressTap = false;
+    }
+  }, true);
+
   if (dots) {
     dots.hidden = false;
     dots.firstElementChild.setAttribute('aria-current', 'true');

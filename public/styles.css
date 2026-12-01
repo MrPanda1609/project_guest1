@@ -178,7 +178,8 @@ button { cursor: pointer; }
 
 .home-content { padding-block: clamp(24px, 2.52vw, 49px) 68px; }
 
-.hero-carousel, .picks-carousel { position: relative; min-width: 0; }
+.hero-carousel, .picks-carousel { position: relative; min-width: 0; overflow: clip; }
+[data-slide] { touch-action: pan-y pinch-zoom; }
 .hero {
   position: relative;
   display: block;
@@ -189,7 +190,7 @@ button { cursor: pointer; }
   color: var(--white);
 }
 .hero-photo { position: absolute; z-index: -1; inset: 0; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; scale: 1; transition: scale 340ms var(--ease); }
 .hero::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, var(--clear) 35%, var(--veil) 86%, var(--navy)); }
 .hero-text { position: absolute; inset: auto clamp(34px, 3.45vw, 66px) clamp(29px, 2.65vw, 54px); }
 .hero-category { display: inline-block; margin-bottom: clamp(9px, 1.05vw, 20px); padding: .16em 1.3em .21em; background: var(--label); font-size: clamp(.875rem, 1.47vw, 1.72rem); font-weight: 750; line-height: 1.28; }
@@ -220,9 +221,14 @@ button { cursor: pointer; }
 .carousel-controls button:focus-visible { outline-color: var(--white); outline-offset: -4px; }
 .carousel-controls [data-previous] { left: 9px; }
 .carousel-controls [data-next] { right: 9px; }
-.carousel-controls .icon { width: 37px; height: 37px; }
-[data-slide].is-entering { animation: enter var(--short) var(--ease); }
+.carousel-controls .icon { width: 37px; height: 37px; transition: translate var(--short) var(--ease); }
+[data-slide] { transition: translate 220ms var(--ease); }
+[data-slide].is-dragging { translate: var(--drag-x, 0) 0; transition: none; }
+[data-slide].is-entering { animation: carousel-enter 290ms var(--ease); }
+[data-direction="next"] { --slide-from: 34px; }
+[data-direction="previous"] { --slide-from: -34px; }
 .hero-slide.is-entering .hero-photo img { animation: ease-frame 390ms var(--ease); }
+@keyframes carousel-enter { from { opacity: .55; transform: translateX(var(--slide-from)); } to { opacity: 1; transform: translateX(0); } }
 @keyframes enter { from { opacity: .6; } to { opacity: 1; } }
 @keyframes ease-frame { from { transform: scale(1.025); } to { transform: scale(1); } }
 
@@ -231,6 +237,7 @@ button { cursor: pointer; }
 .story-media { overflow: hidden; background: var(--pale); }
 .story-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 330ms var(--ease); }
 .story h3 { font-size: clamp(1.03rem, 1.41vw, 1.56rem); font-weight: 800; line-height: 1.25; letter-spacing: -.019em; }
+.story:not(.story--overlay) h3 { transition: color var(--short) var(--ease); }
 .story p { margin-top: 7px; font-size: clamp(.86rem, 1.06vw, 1.15rem); line-height: 1.43; }
 .story:not(.story--overlay) p { color: var(--muted); }
 .story--overlay { position: relative; display: grid; min-width: 0; overflow: hidden; isolation: isolate; color: var(--white); background: var(--navy); }
@@ -371,6 +378,10 @@ figcaption { color: var(--muted); background: var(--pale); font-size: .76rem; fo
 .footer-inner a:focus-visible { outline-color: var(--white); }
 
 @media (hover: hover) {
+  .hero-carousel .hero:hover .hero-photo img { scale: 1.045; }
+  .story:not(.story--overlay):hover h3 { color: var(--accent); }
+  .carousel-controls [data-previous]:hover .icon { translate: -3px; }
+  .carousel-controls [data-next]:hover .icon { translate: 3px; }
   .events a:hover { text-decoration: underline; text-underline-offset: .19em; }
   .story:hover img { transform: scale(1.035); }
   .story:hover h3 { text-decoration: underline; text-underline-offset: .19em; text-decoration-thickness: 1px; }
@@ -437,4 +448,6 @@ figcaption { color: var(--muted); background: var(--pale); font-size: .76rem; fo
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .story:hover img { transform: none; }
+  .hero-carousel .hero:hover .hero-photo img { scale: 1; }
+  [data-slide].is-dragging, .carousel-controls button:hover .icon { translate: none; }
 }
