@@ -239,6 +239,10 @@ button { cursor: pointer; }
 .story h3 { font-size: clamp(1.03rem, 1.41vw, 1.56rem); font-weight: 800; line-height: 1.25; letter-spacing: -.019em; }
 .story:not(.story--overlay) h3 { transition: color var(--short) var(--ease); }
 .story p { margin-top: 7px; font-size: clamp(.86rem, 1.06vw, 1.15rem); line-height: 1.43; }
+.story p, .article-body > p, .review-triptych > p {
+  text-align: justify;
+  text-align-last: start;
+}
 .story:not(.story--overlay) p { color: var(--muted); }
 .story--overlay { position: relative; display: grid; min-width: 0; overflow: hidden; isolation: isolate; color: var(--white); background: var(--navy); }
 .story--overlay .story-media { position: absolute; z-index: -1; inset: 0; }
